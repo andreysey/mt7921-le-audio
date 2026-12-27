@@ -1,0 +1,11 @@
+driver: master DD8988F80E22C9488D0686F, BlueZ under test 5.88, sound server: PulseAudio (on PipeWire 1.6.12)
+firmware: Build Time: 20261207091133
+  connected over LE Audio after 12 s (try 1)
+round 1 (single): ok
+  connected over LE Audio after 11 s (try 1)
+round 2 (double): BLUETOOTHD CRASH
+  bluetoothd ended with code 1
+  restarting Bluetooth in the virtual machine
+  did not recover
+Summary (master): 2 rounds, 1 bluetoothd crashes, 1 memory reports, 0 chip crashes
+kernel problems: 0

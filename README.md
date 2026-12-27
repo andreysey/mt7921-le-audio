@@ -20,7 +20,7 @@ and one headset. Read them before you run them.
 | The controller crashes when the sound links (CIS) are closed | Firmware fault. RFC patch below avoids the crash |
 | 2.4 GHz Wi-Fi almost stops during LE Audio | Not solved. Use 5 GHz with a fixed BSSID |
 | Switching to the headset microphone often fails | Not solved |
-| `bluetoothd` 5.87 crashed twice | `reports/bluetoothd-crashes.txt`. One looks like bluez issue 2537 |
+| `bluetoothd` crashes after two quick WirePlumber restarts | Reproduced with 5.88 and newer code, reported as bluez issue 3106 |
 | Kernel BUG in `hci_unregister_dev()` after repeated controller crashes | Seen once, in the mail below |
 
 ## Patch results (real controller in a virtual machine)
@@ -46,6 +46,7 @@ connected to a phone early in the 7.3.9 test; the result is the same without tha
 - `bt-patch/vm/`, `inject.py`: tests with an emulated controller.
 - `bt-patch/real/`, `bt-patch/k74/`: test with the real controller, for 7.3.9 and 7.4.
   `bluetooth-back.sh` gives Bluetooth back if a test did not.
+- `bt-patch/bluez-crash/`: test for the `bluetoothd` crash, with AddressSanitizer builds of BlueZ.
 - `bt-patch/results/`: results and kernel logs.
 - `reports/`: what was sent, and where.
 - `NOTES.md`: how to build the test setup again, and what we learned.
@@ -58,6 +59,7 @@ and the firmware file are not included and have to be downloaded or built again.
 - Mail to linux-bluetooth, linux-wireless and linux-mediatek, 2026-12-27, subject
   "[RESEND] MT7921: LE Audio CIS stalls 2.4 GHz Wi-Fi, and missing CIS Disconnect Complete, then coredump (with RFC patch)"
 - PipeWire: https://gitlab.freedesktop.org/pipewire/pipewire/-/work_items/5282#note_3879359
+- BlueZ: https://github.com/bluez/bluez/issues/3106
 
 ## Next steps
 
@@ -65,7 +67,7 @@ and the firmware file are not included and have to be downloaded or built again.
 - [ ] If the developers like the patch: add a Signed-off-by and send it as a normal patch.
 - [ ] Remove the firmware override when the system ships `20261207091133` or newer.
 - [ ] Test the microphone again after a BlueZ update (`mic-volume-test.sh`).
-- [ ] Maybe comment on https://github.com/bluez/bluez/issues/2537.
+- [ ] BlueZ issue 3106: comment by about 20 January 2027 if there is no reply, or it gets closed as stale.
 
 ## Never add
 

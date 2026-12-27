@@ -33,6 +33,13 @@ container `localhost/bt-build74` from `k74/Containerfile`, then run `k74/build.s
 switches that lose or delay events. It expects copies of `net/bluetooth` named `t0` (original),
 `t1` (first patch version, not included here) and `t2` (this patch).
 
+**BlueZ crash test**: needs `real/mods` (made by `real/make-image.sh`) and the containers `bt-tester`
+and `bt-real`. In `bluez-crash`: `podman build -t localhost/bluez-asan -f Containerfile.build .`,
+then `./make-image.sh` and `./crash-test.sh both`. After the run on 2026-12-27 the scripts got
+timeouts and a sleep lock. These changes were only checked without the chip.
+
+All tests with the real chip also need a container `localhost/qemu-vm` with `qemu-system-x86_64`.
+
 ## What the patch does
 
 The kernel waits 2 s for a CIS Disconnect Complete. The patch waits 5 s, then disconnects the ACL,
@@ -53,4 +60,6 @@ the original driver).
 - 5 GHz Wi-Fi drops during background scans. A fixed BSSID in the Wi-Fi profile stops them.
 - On the laptop: 17 open/close rounds, 1 crash (`reports/laptop-crash-test.txt`).
 - `bluetoothd` crashes: same functions unchanged in BlueZ 5.88 and in master on 2026-12-27.
+- `lend.sh` masks `bluetooth.service` until the next start or the end of the test. Without that, the
+  desktop started it again about twice a second. If a test is cut off, run `bluetooth-back.sh`.
 - The kernel mailing lists reject HTML mail. Use plain text mode.

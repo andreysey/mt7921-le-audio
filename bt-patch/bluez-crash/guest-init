@@ -1,0 +1,10 @@
+#!/bin/bash
+# First program inside the virtual machine
+export PATH=/usr/sbin:/usr/bin:/sbin:/bin HOME=/root LC_ALL=C XDG_RUNTIME_DIR=/run/user/0
+mount -t proc p /proc; mount -t sysfs s /sys; mount -t devtmpfs d /dev 2>/dev/null; mkdir -p /dev/pts /dev/shm; mount -t devpts x /dev/pts; mount -t tmpfs t /dev/shm; mount -t tmpfs t /run; mount -t tmpfs t /tmp; mkdir -p -m 700 /run/user/0 /run/dbus /w
+V=$(sed -n 's/.*bt\.variant=\([a-z]*\).*/\1/p' /proc/cmdline); TAG=$(sed -n 's/.*bt\.tag=\([a-z0-9-]*\).*/\1/p' /proc/cmdline); EVMAX=$(sed -n 's/.*bt\.events=\([0-9]*\).*/\1/p' /proc/cmdline); export TAG EVMAX O=/w/$TAG V ROUNDS=$(sed -n 's/.*bt\.rounds=\([0-9]*\).*/\1/p' /proc/cmdline)
+for m in $(cat /mods/9p.list); do insmod /mods/$m || echo "INSMOD FAILED $m"; done
+mount -t 9p -o trans=virtio,version=9p2000.L,msize=262144 w /w || echo "NO SHARE"
+mkdir -p $O; for m in $(cat /mods/bt.list); do case $m in bluetooth.ko*) insmod /mods/bluetooth-patched.ko disable_ertm=1 ;; *) insmod /mods/$m ;; esac || echo "INSMOD FAILED $m"; done
+bash /guest.sh 2>&1 | tee $O/result.txt
+dmesg > $O/kernel.txt; sync; poweroff -f

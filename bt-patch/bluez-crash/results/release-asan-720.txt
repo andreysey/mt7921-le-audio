@@ -1,0 +1,106 @@
+=================================================================
+==720==ERROR: AddressSanitizer: heap-use-after-free on address 0x7c53a99e2238 at pc 0x0000005d05dc bp 0x7fffcb858fe0 sp 0x7fffcb858fd8
+READ of size 1 at 0x7c53a99e2238 thread T0
+    #0 0x0000005d05db in find_cig_enumerate_setup profiles/audio/bap.c:2479
+    #1 0x0000006fcd95 in queue_find src/shared/queue.c:230
+    #2 0x0000005cdeb0 in find_cig_ep profiles/audio/bap.c:2491
+    #3 0x0000006fcd95 in queue_find src/shared/queue.c:230
+    #4 0x0000005cf7fb in find_cig_session profiles/audio/bap.c:2504
+    #5 0x0000006fcd95 in queue_find src/shared/queue.c:230
+    #6 0x0000005d007f in find_cig_enumerate profiles/audio/bap.c:2539
+    #7 0x0000005d007f in bap_update_cigs_cb profiles/audio/bap.c:2693
+    #8 0x7f63aba49f93 in g_idle_dispatch (/lib64/libglib-2.0.so.0+0xf6f93) (BuildId: 294bfb12612dfddc8c37f6b887cf1f900e37c4d4)
+    #9 0x7f63aba4c5a3 in g_main_context_dispatch_unlocked (/lib64/libglib-2.0.so.0+0xf95a3) (BuildId: 294bfb12612dfddc8c37f6b887cf1f900e37c4d4)
+    #10 0x7f63aba4da27 in g_main_context_iterate_unlocked.isra.0 (/lib64/libglib-2.0.so.0+0xfaa27) (BuildId: 294bfb12612dfddc8c37f6b887cf1f900e37c4d4)
+    #11 0x7f63aba4dc56 in g_main_loop_run (/lib64/libglib-2.0.so.0+0xfac56) (BuildId: 294bfb12612dfddc8c37f6b887cf1f900e37c4d4)
+    #12 0x0000007b474e in mainloop_run src/shared/mainloop-glib.c:65
+    #13 0x0000007b4efe in mainloop_run_with_signal src/shared/mainloop-notify.c:196
+    #14 0x0000006bf6dd in main src/main.c:1745
+    #15 0x7f63aae7d340 in __libc_start_call_main (/lib64/libc.so.6+0x7d340) (BuildId: 147a5b6bdf524987fda044255fd1d297390478f8)
+    #16 0x7f63aae7d457 in __libc_start_main@GLIBC_2.2.5 (/lib64/libc.so.6+0x7d457) (BuildId: 147a5b6bdf524987fda044255fd1d297390478f8)
+    #17 0x000000546a24 in _start (/opt/bluetoothd-release+0x546a24) (BuildId: ba27359cc46e80cf9d286cc2ab968ab6363da820)
+
+0x7c53a99e2238 is located 56 bytes inside of 168-byte region [0x7c53a99e2200,0x7c53a99e22a8)
+freed by thread T0 here:
+    #0 0x7f63ab36420f in free.part.0 (/lib64/libasan.so.8+0x16420f) (BuildId: a28ebf01aa54e339edbb18cfe63e166347ac64f3)
+    #1 0x00000074d625 in bap_stream_free src/shared/bap.c:1259
+    #2 0x00000074d625 in bt_bap_stream_unref src/shared/bap.c:1495
+    #3 0x00000074f10d in bap_ucast_detach src/shared/bap.c:1519
+    #4 0x000000765c4c in bap_stream_state_changed src/shared/bap.c:1654
+    #5 0x0000007668e4 in bap_ep_set_status src/shared/bap.c:5747
+    #6 0x000000767c3f in read_ase_status src/shared/bap.c:5766
+    #7 0x0000007312a6 in read_long_cb src/shared/gatt-client.c:3104
+    #8 0x000000726d3a in handle_rsp src/shared/att.c:913
+    #9 0x000000726d3a in can_read_data src/shared/att.c:1106
+    #10 0x0000007b3226 in watch_callback src/shared/io-glib.c:173
+    #11 0x7f63aba4c5a3 in g_main_context_dispatch_unlocked (/lib64/libglib-2.0.so.0+0xf95a3) (BuildId: 294bfb12612dfddc8c37f6b887cf1f900e37c4d4)
+    #12 0x7f63aba4da27 in g_main_context_iterate_unlocked.isra.0 (/lib64/libglib-2.0.so.0+0xfaa27) (BuildId: 294bfb12612dfddc8c37f6b887cf1f900e37c4d4)
+    #13 0x7f63aba4dc56 in g_main_loop_run (/lib64/libglib-2.0.so.0+0xfac56) (BuildId: 294bfb12612dfddc8c37f6b887cf1f900e37c4d4)
+    #14 0x0000007b474e in mainloop_run src/shared/mainloop-glib.c:65
+    #15 0x0000007b4efe in mainloop_run_with_signal src/shared/mainloop-notify.c:196
+    #16 0x0000006bf6dd in main src/main.c:1745
+    #17 0x7f63aae7d340 in __libc_start_call_main (/lib64/libc.so.6+0x7d340) (BuildId: 147a5b6bdf524987fda044255fd1d297390478f8)
+    #18 0x7f63aae7d457 in __libc_start_main@GLIBC_2.2.5 (/lib64/libc.so.6+0x7d457) (BuildId: 147a5b6bdf524987fda044255fd1d297390478f8)
+    #19 0x000000546a24 in _start (/opt/bluetoothd-release+0x546a24) (BuildId: ba27359cc46e80cf9d286cc2ab968ab6363da820)
+
+previously allocated by thread T0 here:
+    #0 0x7f63ab36515f in malloc (/lib64/libasan.so.8+0x16515f) (BuildId: a28ebf01aa54e339edbb18cfe63e166347ac64f3)
+    #1 0x0000006fd627 in util_malloc src/shared/util.c:46
+    #2 0x000000756059 in bap_stream_new src/shared/bap.c:3094
+    #3 0x000000762ba8 in bap_ucast_stream_new src/shared/bap.c:6974
+    #4 0x000000762ba8 in bt_bap_stream_new src/shared/bap.c:6991
+    #5 0x0000005d619e in setup_config profiles/audio/bap.c:1939
+    #6 0x0000005d63e4 in bap_config_setup profiles/audio/bap.c:2004
+    #7 0x0000006fcce2 in queue_foreach src/shared/queue.c:207
+    #8 0x0000005cf73f in bap_config profiles/audio/bap.c:2015
+    #9 0x0000006fcce2 in queue_foreach src/shared/queue.c:207
+    #10 0x0000005cf6bf in bap_select_complete profiles/audio/bap.c:2041
+    #11 0x0000005d5823 in select_cb profiles/audio/bap.c:2067
+    #12 0x000000552d3d in pac_select_cb profiles/audio/media.c:1028
+    #13 0x00000054c387 in endpoint_reply profiles/audio/media.c:496
+    #14 0x7f63ab1d2b91 in complete_pending_call_and_unlock.lto_priv.0 (/lib64/libdbus-1.so.3+0x2ab91) (BuildId: 1bf90852b6864bfd91c73f6ac5241059b22bc3c4)
+    #15 0x7f63ab1d7844 in dbus_connection_dispatch (/lib64/libdbus-1.so.3+0x2f844) (BuildId: 1bf90852b6864bfd91c73f6ac5241059b22bc3c4)
+    #16 0x0000006ea6fc in message_dispatch gdbus/mainloop.c:59
+    #17 0x7f63aba49f93 in g_idle_dispatch (/lib64/libglib-2.0.so.0+0xf6f93) (BuildId: 294bfb12612dfddc8c37f6b887cf1f900e37c4d4)
+    #18 0x7f63aba4c5a3 in g_main_context_dispatch_unlocked (/lib64/libglib-2.0.so.0+0xf95a3) (BuildId: 294bfb12612dfddc8c37f6b887cf1f900e37c4d4)
+    #19 0x7f63aba4da27 in g_main_context_iterate_unlocked.isra.0 (/lib64/libglib-2.0.so.0+0xfaa27) (BuildId: 294bfb12612dfddc8c37f6b887cf1f900e37c4d4)
+    #20 0x7f63aba4dc56 in g_main_loop_run (/lib64/libglib-2.0.so.0+0xfac56) (BuildId: 294bfb12612dfddc8c37f6b887cf1f900e37c4d4)
+    #21 0x0000007b474e in mainloop_run src/shared/mainloop-glib.c:65
+    #22 0x0000007b4efe in mainloop_run_with_signal src/shared/mainloop-notify.c:196
+    #23 0x0000006bf6dd in main src/main.c:1745
+    #24 0x7f63aae7d340 in __libc_start_call_main (/lib64/libc.so.6+0x7d340) (BuildId: 147a5b6bdf524987fda044255fd1d297390478f8)
+    #25 0x7f63aae7d457 in __libc_start_main@GLIBC_2.2.5 (/lib64/libc.so.6+0x7d457) (BuildId: 147a5b6bdf524987fda044255fd1d297390478f8)
+
+SUMMARY: AddressSanitizer: heap-use-after-free profiles/audio/bap.c:2479 in find_cig_enumerate_setup
+Shadow bytes around the buggy address:
+  0x7c53a99e1f80: fd fd fd fd fd fd fd fd fd fd fd fd fa fa fa fa
+  0x7c53a99e2000: fa fa fa fa 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7c53a99e2080: 00 00 00 00 00 00 00 00 00 fa fa fa fa fa fa fa
+  0x7c53a99e2100: fa fa 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7c53a99e2180: 00 00 00 00 00 00 00 00 fa fa fa fa fa fa fa fa
+=>0x7c53a99e2200: fd fd fd fd fd fd fd[fd]fd fd fd fd fd fd fd fd
+  0x7c53a99e2280: fd fd fd fd fd fa fa fa fa fa fa fa fa fa 00 00
+  0x7c53a99e2300: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7c53a99e2380: 00 00 00 00 fa fa fa fa fa fa fa fa 00 00 00 00
+  0x7c53a99e2400: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7c53a99e2480: 00 00 fa fa fa fa fa fa fa fa fd fd fd fd fd fd
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==720==ABORTING
