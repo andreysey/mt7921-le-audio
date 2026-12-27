@@ -1,0 +1,20 @@
+cSeaBIOS (version 1.17.0-9.fc43)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCBBE0+3EF0BBE0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM..c.module: 8E3AE18C530117F1AD184C7
+### ISO Disconnect
+ISO Disconnect - Success                             Passed       0.660 seconds
+### ISO Reconnect AC 6(i)
+ISO Reconnect AC 6(i) - Success                      Passed       0.743 seconds
+### ISO Reconnect AC 6(ii)
+ISO Reconnect AC 6(ii) - Success                     Passed       0.764 seconds
+### kernel
+[    0.655296] Bluetooth: hci0: TEST: CIS confirmation 600 ms late
+[    1.325474] Bluetooth: hci0: TEST: CIS confirmation 600 ms late
+[    2.071473] Bluetooth: hci0: TEST: CIS confirmation 600 ms late
+### end
+[    2.820481] reboot: Power down

@@ -1,0 +1,24 @@
+cSeaBIOS (version 1.17.0-9.fc43)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCBBE0+3EF0BBE0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM...
+cmodule: DDDC4CE5CC00BC387F9B07A
+### ISO Reconnect AC 6
+ISO Reconnect AC 6(i) - Success                      Passed       0.110 seconds
+ISO Reconnect AC 6(ii) - Success                     Passed       0.110 seconds
+### ISO Disconnect
+ISO Disconnect - Success                             Passed       0.058 seconds
+### ISO AC 6
+ISO AC 6(i) - Success                                Passed       0.071 seconds
+ISO AC 6(ii) - Success                               Passed       0.087 seconds
+ISO AC 6(ii) CIS 0xEF/auto - Success                 Passed       0.087 seconds
+ISO AC 6(ii) CIS 0xEF/0xEF - Invalid                 Passed       0.027 seconds
+### ISO Reconnect -
+ISO Reconnect - Success                              Passed       0.069 seconds
+### kernel
+### end
+[    1.226211] reboot: Power down

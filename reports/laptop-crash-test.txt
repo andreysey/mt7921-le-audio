@@ -1,0 +1,22 @@
+== Wi-Fi 2.4 GHz: freq: 2412.0
+round 1 15:00:04: opened, closed, ok
+round 2 15:00:13: opened, closed, ok
+round 3 15:00:23: opened, closed, ok
+round 4 15:00:32: opened, closed, ok
+round 5 15:00:41: opened, closed, ok
+round 6 15:00:51: opened, closed, ok
+round 7 15:01:00: opened, closed, ok
+round 8 15:01:09: opened, closed, ok
+round 9 15:01:18: opened, closed, ok
+round 10 15:01:28: opened, closed, ok
+Summary: 10 valid rounds, 0 refused commands, 0 crashes, chip stuck so far: 0
+== Wi-Fi 5 GHz: freq: 5180.0
+round 1 15:01:54: opened, closed, ok
+round 2 15:02:07: opened, closed, ok
+round 3 15:02:17: opened, closed, ok
+round 4 15:02:26: opened, closed, ok
+round 5 15:02:35: opened, closed, ok
+round 6 15:02:45: opened, closed, ok
+round 7 15:02:58: opened, closed, CRASH
+15:03:49 no connection, restarting the laptop's Bluetooth
+Stopped: the headphones do not connect.

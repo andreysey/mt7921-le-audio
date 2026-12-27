@@ -1,0 +1,24 @@
+cSeaBIOS (version 1.17.0-9.fc43)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCBBE0+3EF0BBE0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM...
+cmodule: FCF2881783CCB3DE986272C
+### ISO Disconnect
+ISO Disconnect - Success                             Passed       0.703 seconds
+### ISO Reconnect AC 6(i)
+ISO Reconnect AC 6(i) - Success                      Timed out    2.726 seconds
+### ISO Reconnect AC 6(ii)
+ISO Reconnect AC 6(ii) - Success                     Timed out    1.993 seconds
+### kernel
+[    0.666008] Bluetooth: hci0: TEST: CIS confirmation 600 ms late
+[    1.069627] Bluetooth: hci0: CIS disconnect timed out, disconnecting ACL 0x0001
+[    1.377229] Bluetooth: hci0: TEST: CIS confirmation 600 ms late
+[    1.781646] Bluetooth: hci0: CIS disconnect timed out, disconnecting ACL 0x0001
+[    4.108249] Bluetooth: hci0: TEST: CIS confirmation 600 ms late
+[    4.509995] Bluetooth: hci0: CIS disconnect timed out, disconnecting ACL 0x0001
+### end
+[    6.090835] reboot: Power down

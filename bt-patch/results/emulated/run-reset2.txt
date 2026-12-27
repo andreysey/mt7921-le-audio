@@ -1,0 +1,32 @@
+cSeaBIOS (version 1.17.0-9.fc43)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCBBE0+3EF0BBE0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM...
+cmodule: 8E3AE18C530117F1AD184C7
+### ISO Disconnect
+ISO Disconnect - Success                             Passed       1.503 seconds
+### ISO Reconnect AC 6(i)
+ISO Reconnect AC 6(i) - Success                      Timed out    2.048 seconds
+### ISO Reconnect AC 6(ii)
+ISO Reconnect AC 6(ii) - Success                     Timed out    1.995 seconds
+### kernel
+[    0.530106] Bluetooth: hci0: TEST: dropping disconnect event
+[    1.562862] Bluetooth: hci0: CIS disconnect timed out, disconnecting ACL 0x0001
+[    1.563006] Bluetooth: hci0: TEST: dropping disconnect event
+[    1.970864] Bluetooth: hci0: ACL 0x0001 disconnect timed out, resetting
+[    2.043318] Bluetooth: hci0: TEST: dropping disconnect event
+[    3.098910] Bluetooth: hci0: CIS disconnect timed out, disconnecting ACL 0x0001
+[    3.099233] Bluetooth: hci0: TEST: dropping disconnect event
+[    3.506877] Bluetooth: hci0: ACL 0x0001 disconnect timed out, resetting
+[    3.513046] Bluetooth: hci0: TEST: dropping disconnect event
+[    4.096248] Bluetooth: hci0: TEST: dropping disconnect event
+[    5.146885] Bluetooth: hci0: CIS disconnect timed out, disconnecting ACL 0x0001
+[    5.147151] Bluetooth: hci0: TEST: dropping disconnect event
+[    5.554883] Bluetooth: hci0: ACL 0x0001 disconnect timed out, resetting
+[    5.563235] Bluetooth: hci0: TEST: dropping disconnect event
+### end
+[    6.088871] reboot: Power down

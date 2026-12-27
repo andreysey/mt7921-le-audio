@@ -1,0 +1,161 @@
+cSeaBIOS (version 1.17.0-9.fc43)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCBBE0+3EF0BBE0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM..cmodule: 4EFD665531699A7B4887081
+### 
+Basic Framework - Success                            Passed       0.014 seconds
+Basic ISO Socket - Success                           Passed       0.018 seconds
+Basic ISO Get Socket Option - Success                Passed       0.011 seconds
+Basic ISO Set Socket Option - Success                Passed       0.011 seconds
+ISO QoS 8_1_1 - Success                              Passed       0.059 seconds
+ISO QoS 8_2_1 - Success                              Passed       0.059 seconds
+ISO QoS 16_1_1 - Success                             Passed       0.062 seconds
+ISO QoS 16_2_1 - Success                             Passed       0.058 seconds
+ISO QoS 16_2_1 CIG 0x01 - Success                    Passed       0.060 seconds
+ISO QoS 16_2_1 CIG 0x01 CIS 0x01 - Success           Passed       0.059 seconds
+ISO QoS 24_1_1 - Success                             Passed       0.058 seconds
+ISO QoS 24_2_1 - Success                             Passed       0.062 seconds
+ISO QoS 32_1_1 - Success                             Passed       0.067 seconds
+ISO QoS 32_2_1 - Success                             Passed       0.063 seconds
+ISO QoS 44_1_1 - Success                             Passed       0.059 seconds
+ISO QoS 44_2_1 - Success                             Passed       0.059 seconds
+ISO QoS 48_1_1 - Success                             Passed       0.059 seconds
+ISO QoS 48_2_1 - Success                             Passed       0.060 seconds
+ISO QoS 48_3_1 - Success                             Passed       0.058 seconds
+ISO QoS 48_4_1 - Success                             Passed       0.058 seconds
+ISO QoS 48_5_1 - Success                             Passed       0.058 seconds
+ISO QoS 48_6_1 - Success                             Passed       0.058 seconds
+ISO QoS 8_1_2 - Success                              Passed       0.059 seconds
+ISO QoS 8_2_2 - Success                              Passed       0.059 seconds
+ISO QoS 16_1_2 - Success                             Passed       0.055 seconds
+ISO QoS 16_2_2 - Success                             Passed       0.059 seconds
+ISO QoS 24_1_2 - Success                             Passed       0.065 seconds
+ISO QoS 24_2_2 - Success                             Passed       0.057 seconds
+ISO QoS 32_1_2 - Success                             Passed       0.064 seconds
+ISO QoS 32_2_2 - Success                             Passed       0.056 seconds
+ISO QoS 44_1_2 - Success                             Passed       0.060 seconds
+ISO QoS 44_2_2 - Success                             Passed       0.060 seconds
+ISO QoS 48_1_2 - Success                             Passed       0.060 seconds
+ISO QoS 48_2_2 - Success                             Passed       0.060 seconds
+ISO QoS 48_3_2 - Success                             Passed       0.065 seconds
+ISO QoS 48_4_2 - Success                             Passed       0.059 seconds
+ISO QoS 48_5_2 - Success                             Passed       0.057 seconds
+ISO QoS 48_6_2 - Success                             Passed       0.059 seconds
+ISO QoS 16_1_gs - Success                            Passed       0.060 seconds
+ISO QoS 16_2_gs - Success                            Passed       0.059 seconds
+ISO QoS 32_1_gs - Success                            Passed       0.059 seconds
+ISO QoS 32_2_gs - Success                            Passed       0.058 seconds
+ISO QoS 48_1_gs - Success                            Passed       0.059 seconds
+ISO QoS 48_2_gs - Success                            Passed       0.058 seconds
+ISO QoS 32_1_gr - Success                            Passed       0.065 seconds
+ISO QoS 32_2_gr - Success                            Passed       0.059 seconds
+ISO QoS 48_1_gr - Success                            Passed       0.059 seconds
+ISO QoS 48_2_gr - Success                            Passed       0.059 seconds
+ISO QoS 48_3_gr - Success                            Passed       0.057 seconds
+ISO QoS 48_4_gr - Success                            Passed       0.063 seconds
+ISO QoS 48_1_g - Success                             Passed       0.026 seconds
+ISO QoS 48_2_g - Success                             Passed       0.019 seconds
+ISO QoS 48_3_g - Success                             Passed       0.019 seconds
+ISO QoS 48_4_g - Success                             Passed       0.019 seconds
+ISO QoS - Invalid                                    Passed       0.013 seconds
+ISO QoS CIG 0xF0 - Invalid                           Passed       0.011 seconds
+ISO QoS CIS 0xF0 - Invalid                           Passed       0.011 seconds
+ISO Connect - Reject                                 Passed       0.055 seconds
+ISO Send - Success                                   Passed       0.064 seconds
+ISO Send - TX Timestamping                           Passed       0.058 seconds
+ISO Send - TX CMSG Timestamping                      Passed       0.054 seconds
+ISO Receive - Success                                Passed       0.028 seconds
+ISO Receive Fragmented - Success                     Passed       0.028 seconds
+ISO Receive Timestamped - Success                    Passed       0.027 seconds
+ISO Receive Packet Status - Success                  Passed       0.027 seconds
+ISO Receive Packet Seqnum - Success                  Passed       0.027 seconds
+ISO Receive - RX Timestamping                        Passed       0.025 seconds
+ISO Receive - HW Timestamping                        Passed       0.031 seconds
+ISO Receive Fragmented - HW Timestamping             Passed       0.027 seconds
+ISO Defer - Success                                  Passed       0.019 seconds
+ISO Defer Connect - Success                          Passed       0.058 seconds
+ISO Defer Close - Success                            Passed       0.019 seconds
+ISO Connect Close - Success                          Passed       0.031 seconds
+ISO Defer Wait Close - Success                       Passed       0.067 seconds
+ISO Connect Wait Close - Success                     Passed       0.061 seconds
+ISO Connect Suspend - Success                        Passed       0.035 seconds
+ISO Connected Suspend - Success                      Passed       0.059 seconds
+ISO Connect2 CIG 0x01 - Success                      Passed       0.083 seconds
+ISO Connect2 Busy CIG 0x01 - Success/Invalid         Passed       0.314 seconds
+ISO Defer Connect2 CIG 0x01 - Success                Passed       0.097 seconds
+ISO Connect2 Suspend - Success                       Passed       0.055 seconds
+ISO Connected2 Suspend - Success                     Passed       0.083 seconds
+ISO Connect ACL Disconnect - Failure                 Passed       0.059 seconds
+ISO Defer Send - Success                             Passed       0.059 seconds
+ISO 48_2_1 Defer Send - Success                      Passed       0.058 seconds
+ISO Defer Receive - Success                          Passed       0.029 seconds
+ISO 48_2_1 Defer Receive - Success                   Passed       0.027 seconds
+ISO Defer Reject - Success                           Passed       0.032 seconds
+ISO Send and Receive - Success                       Passed       0.059 seconds
+ISO Disconnect - Success                             Passed       0.060 seconds
+ISO Reconnect - Success                              Passed       0.079 seconds
+ISO Reconnect Send and Receive #16 - Success         Passed       0.085 seconds
+ISO AC 1 & 4 - Success                               Passed       0.055 seconds
+ISO AC 2 & 10 - Success                              Passed       0.054 seconds
+ISO AC 3 & 5 - Success                               Passed       0.057 seconds
+ISO AC 6(i) - Success                                Passed       0.066 seconds
+ISO AC 6(ii) - Success                               Passed       0.083 seconds
+ISO AC 7(i) - Success                                Passed       0.069 seconds
+ISO AC 7(ii) - Success                               Passed       0.084 seconds
+ISO AC 8(i) - Success                                Passed       0.068 seconds
+ISO AC 8(ii) - Success                               Passed       0.081 seconds
+ISO AC 9(i) - Success                                Passed       0.068 seconds
+ISO AC 9(ii) - Success                               Passed       0.081 seconds
+ISO AC 11(i) - Success                               Passed       0.068 seconds
+ISO AC 11(ii) - Success                              Passed       0.081 seconds
+ISO AC 1 + 2 - Success                               Passed       0.087 seconds
+ISO AC 1 + 2 CIG 0x01/0x02 - Success                 Passed       0.086 seconds
+ISO Reconnect AC 6(i) - Success                      Passed       0.096 seconds
+ISO Reconnect AC 6(ii) - Success                     Passed       0.093 seconds
+ISO AC 6(ii) CIS 0xEF/auto - Success                 Passed       0.083 seconds
+ISO AC 6(ii) CIS 0xEF/0xEF - Invalid                 Passed       0.025 seconds
+ISO Broadcaster - Success                            Passed       0.019 seconds
+ISO Broadcaster PAST Info - Success                  Passed       0.033 seconds
+ISO Broadcaster PAST Info RPA - Success              Passed       0.031 seconds
+ISO Broadcaster PAST Sender - Success                Passed       0.036 seconds
+ISO Broadcaster Encrypted - Success                  Passed       0.018 seconds
+ISO Broadcaster BIG 0x01 - Success                   Passed       0.019 seconds
+ISO Broadcaster BIG 0x01 BIS 0x01 - Success          Passed       0.019 seconds
+ISO Broadcaster SID auto - Success                   Passed       0.021 seconds
+ISO Broadcaster SID 0x01 - Success                   Passed       0.028 seconds
+ISO Broadcaster Reconnect - Success                  Passed       0.028 seconds
+ISO Broadcaster Receiver - Success                   Passed       0.022 seconds
+ISO Broadcaster PAST Receiver - Success              Passed       0.287 seconds
+ISO Broadcaster Receiver SID auto - Success          Passed       0.043 seconds
+ISO Broadcaster Receiver SID 0x01 - Success          Passed       0.024 seconds
+ISO Broadcaster Receiver2 - Success                  Passed       0.032 seconds
+ISO Broadcaster Receiver Encrypted - Success         Passed       0.023 seconds
+ISO Broadcaster Receiver Defer - Success             Passed       0.023 seconds
+ISO Broadcaster Receiver Defer Reconnect - Success   Passed       0.029 seconds
+ISO Broadcaster Receiver2 Defer - Success            Passed       0.037 seconds
+ISO Broadcaster Receiver Defer No BIS - Success      Passed       0.019 seconds
+ISO Broadcaster Receiver Defer PA Bind - Success     Passed       0.030 seconds
+ISO Broadcaster Receiver Defer Get BASE - Success    Passed       0.021 seconds
+ISO Broadcaster Receiver Sync Lost - Success         Passed       0.023 seconds
+ISO Broadcaster PAST Receiver Sync Lost - Success    Passed       0.292 seconds
+ISO Broadcaster AC 12 - Success                      Passed       0.025 seconds
+ISO Broadcaster AC 13 BIG 0x01 BIS 0x01 - Success    Passed       0.027 seconds
+ISO Broadcaster AC 13 BIG 0x01 - Success             Passed       0.034 seconds
+ISO Broadcaster AC 13 Reconnect - Success            Passed       0.023 seconds
+ISO Broadcaster AC 14 - Success                      Passed       0.018 seconds
+ISO Ethtool Get Ts Info - Success                    Passed       0.013 seconds
+### kernel
+[    3.876159] Bluetooth: hci0: Opcode 0x2062 failed: -19
+[    4.131182] Bluetooth: hci0: Opcode 0x202d failed: -112
+[    4.151566] Bluetooth: hci0: Opcode 0x2065 failed: -19
+[    4.209617] Bluetooth: hci0: Opcode 0x2065 failed: -19
+[    4.350385] Bluetooth: hci0: Opcode 0x2062 failed: -16
+[    4.718404] Bluetooth: hci0: Opcode 0x202d failed: -112
+[    4.759576] Bluetooth: hci0: Opcode 0x2065 failed: -19
+[    4.843609] Bluetooth: hci0: Opcode 0x2065 failed: -19
+### end
+[    8.380535] reboot: Power down

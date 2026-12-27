@@ -48,6 +48,7 @@ connected to a phone early in the 7.3.9 test; the result is the same without tha
   `bluetooth-back.sh` gives Bluetooth back if a test did not.
 - `bt-patch/results/`: results and kernel logs.
 - `reports/`: what was sent, and where.
+- `NOTES.md`: how to build the test setup again, and what we learned.
 
 The scripts expect `~/le-audio` and `~/bt-patch`. Kernel sources, built modules, disk images
 and the firmware file are not included and have to be downloaded or built again.

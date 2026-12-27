@@ -1,0 +1,43 @@
+cSeaBIOS (version 1.17.0-9.fc43)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCBBE0+3EF0BBE0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM...
+cmodule: 4EFD665531699A7B4887081
+### 
+Basic Framework - Success                            Passed       0.017 seconds
+Basic SCO Socket - Success                           Passed       0.014 seconds
+Basic SCO Get Socket Option - Success                Passed       0.011 seconds
+Basic SCO Set Socket Option - Success                Passed       0.011 seconds
+eSCO CVSD - Success                                  Passed       0.031 seconds
+eSCO CVSD - Timeout                                  Passed       0.533 seconds
+eSCO CVSD - Close                                    Passed       0.031 seconds
+eSCO mSBC - Success                                  Passed       0.023 seconds
+SCO Disconnect - Success                             Passed       0.031 seconds
+eSCO Simultaneous Disconnect - Failure               Passed       0.031 seconds
+eSCO ACL Disconnect - Failure                        Passed       0.038 seconds
+SCO CVSD 1.1 - Success                               Passed       0.031 seconds
+SCO mSBC 1.1 - Failure                               Passed       0.011 seconds
+SCO CVSD Recv - Success                              Passed       0.032 seconds
+SCO CVSD Recv - RX Timestamping                      Passed       0.031 seconds
+SCO CVSD Send - Success                              Passed       0.031 seconds
+SCO CVSD Send No Flowctl - Success                   Passed       0.030 seconds
+SCO CVSD Send - TX Timestamping                      Passed       0.032 seconds
+SCO CVSD Send No Flowctl - TX Timestamping           Passed       0.031 seconds
+SCO CVSD 1.1 Send - Success                          Passed       0.032 seconds
+SCO CVSD 1.1 Send No Flowctl - Success               Passed       0.028 seconds
+Basic SCO Get Socket Option - Offload - Success      Passed       0.011 seconds
+Basic SCO Set Socket Option - Offload - Success      Passed       0.011 seconds
+eSCO mSBC - Offload - Success                        Passed       0.031 seconds
+SCO Ethtool Get Ts Info - Success                    Passed       0.011 seconds
+SCO Ethtool Get Ts Info No Flowctl - Success         Passed       0.015 seconds
+SCO CVSD Listen - Success                            Passed       0.027 seconds
+SCO CVSD Listen Defer - Success                      Passed       0.029 seconds
+SCO CVSD Listen Recv - Success                       Passed       0.027 seconds
+SCO CVSD Listen Send - Success                       Passed       0.023 seconds
+### kernel
+### end
+[    1.813575] reboot: Power down

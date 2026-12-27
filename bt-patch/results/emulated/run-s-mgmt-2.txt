@@ -1,0 +1,571 @@
+cSeaBIOS (version 1.17.0-9.fc43)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCBBE0+3EF0BBE0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM...
+cmodule: B1C0AFDAE144EFE3085EFFE
+### 
+  Registering Authentication Failed notification
+  New Authentication Failed event received
+  Pair Device (0x0019): Authentication Failed (0x05)
+  Registering Authentication Failed notification
+  Pair Device (0x0019): Authentication Failed (0x05)
+  New Authentication Failed event received
+  Pair Device (0x0019): Authentication Failed (0x05)
+  Pair Device (0x0019): Authentication Failed (0x05)
+  Registering Authentication Failed notification
+  Pair Device (0x0019): Authentication Failed (0x05)
+  New Authentication Failed event received
+  Registering Authentication Failed notification
+  Pair Device (0x0019): Authentication Failed (0x05)
+  New Authentication Failed event received
+  Registering Authentication Failed notification
+  Pair Device (0x0019): Authentication Failed (0x05)
+  New Authentication Failed event received
+  Registering Authentication Failed notification
+  New Authentication Failed event received
+  Registering Authentication Failed notification
+  New Authentication Failed event received
+  Registering Connect Failed notification
+  New Connect Failed event received
+  Registering Authentication Failed notification
+  New Authentication Failed event received
+  Registering Authentication Failed notification
+  New Authentication Failed event received
+  Registering Authentication Failed notification
+  New Authentication Failed event received
+  Get Connection Information (0x0031): Authentication Failed (0x05)
+Controller setup                                     Passed       0.006 seconds
+Controller setup (BR/EDR-only)                       Passed       0.011 seconds
+Controller setup (LE)                                Passed       0.013 seconds
+Invalid command                                      Passed       0.014 seconds
+Read version - Success                               Passed       0.013 seconds
+Read version - Invalid parameters                    Passed       0.014 seconds
+Read version - Invalid index                         Passed       0.013 seconds
+Read commands - Invalid parameters                   Passed       0.013 seconds
+Read commands - Invalid index                        Passed       0.013 seconds
+Read index list - Invalid parameters                 Passed       0.014 seconds
+Read index list - Invalid index                      Passed       0.013 seconds
+Read info - Invalid parameters                       Passed       0.011 seconds
+Read info - Invalid index                            Passed       0.011 seconds
+Read unconfigured index list - Invalid parameters    Passed       0.011 seconds
+Read unconfigured index list - Invalid index         Passed       0.011 seconds
+Read configuration info - Invalid parameters         Passed       0.011 seconds
+Read configuration info - Invalid index              Passed       0.011 seconds
+Read extended index list - Invalid parameters        Passed       0.013 seconds
+Read extended index list - Invalid index             Passed       0.017 seconds
+Set powered on - Success                             Passed       0.011 seconds
+Set powered on - Invalid parameters 1                Passed       0.012 seconds
+Set powered on - Invalid parameters 2                Passed       0.010 seconds
+Set powered on - Invalid parameters 3                Passed       0.013 seconds
+Set powered on - Invalid index                       Passed       0.011 seconds
+Set powered on - Privacy and Advertising             Passed       0.011 seconds
+Set powered off - Success                            Passed       0.015 seconds
+Set powered off - Class of Device                    Passed       0.018 seconds
+Set powered off - Invalid parameters 1               Passed       0.014 seconds
+Set powered off - Invalid parameters 2               Passed       0.011 seconds
+Set powered off - Invalid parameters 3               Passed       0.011 seconds
+Set connectable on - Success 1                       Passed       0.011 seconds
+Set connectable on - Success 2                       Passed       0.011 seconds
+Set connectable on - Invalid parameters 1            Passed       0.011 seconds
+Set connectable on - Invalid parameters 2            Passed       0.011 seconds
+Set connectable on - Invalid parameters 3            Passed       0.011 seconds
+Set connectable on - Invalid index                   Passed       0.011 seconds
+Set connectable on (LE) - Success 1                  Passed       0.013 seconds
+Set connectable on (LE) - Success 2                  Passed       0.017 seconds
+Set connectable on (LE) - Success 3                  Passed       0.014 seconds
+Set connectable off - Success 1                      Passed       0.011 seconds
+Set connectable off - Success 2                      Passed       0.011 seconds
+Set connectable off - Success 3                      Passed       0.011 seconds
+Set connectable off - Success 4                      Passed       0.011 seconds
+Set connectable off (LE) - Success 1                 Passed       0.014 seconds
+Set connectable off (LE) - Success 2                 Passed       0.014 seconds
+Set connectable off (LE) - Success 3                 Passed       0.014 seconds
+Set connectable off (LE) - Success 4                 Passed       0.010 seconds
+Set fast connectable on - Success 1                  Passed       0.013 seconds
+Set fast connectable on - Success 2                  Passed       0.014 seconds
+Set fast connectable on - Success 3                  Passed       0.013 seconds
+Set fast connectable on - Invalid Params 1           Passed       0.011 seconds
+Set fast connectable on - Not Supported 1            Passed       0.013 seconds
+Set bondable on - Success                            Passed       0.015 seconds
+Set bondable on - Invalid parameters 1               Passed       0.011 seconds
+Set bondable on - Invalid parameters 2               Passed       0.011 seconds
+Set bondable on - Invalid parameters 3               Passed       0.014 seconds
+Set bondable on - Invalid index                      Passed       0.011 seconds
+Set discoverable on - Invalid parameters 1           Passed       0.011 seconds
+Set discoverable on - Invalid parameters 2           Passed       0.010 seconds
+Set discoverable on - Invalid parameters 3           Passed       0.014 seconds
+Set discoverable on - Invalid parameters 4           Passed       0.010 seconds
+Set discoverable on - Not powered 1                  Passed       0.014 seconds
+Set discoverable on - Not powered 2                  Passed       0.014 seconds
+Set discoverable on - Rejected 1                     Passed       0.011 seconds
+Set discoverable on - Rejected 2                     Passed       0.015 seconds
+Set discoverable on - Rejected 3                     Passed       0.011 seconds
+Set discoverable on - Success 1                      Passed       0.011 seconds
+Set discoverable on - Success 2                      Passed       0.011 seconds
+Set discoverable on timeout - Success 1              Passed       0.011 seconds
+Set discoverable on timeout - Success 2 (Timeout)    Passed       1.066 seconds
+Set discoverable on (LE) - Success 1                 Passed       0.011 seconds
+Set discoverable off - Success 1                     Passed       0.011 seconds
+Set discoverable off - Success 2                     Passed       0.011 seconds
+Set limited discoverable on - Success 1              Passed       0.015 seconds
+Set limited discoverable on - Success 2              Passed       0.011 seconds
+Set limited discoverable on - Success 3              Passed       0.011 seconds
+Set limited discoverable on (LE) - Success 1         Passed       0.011 seconds
+Set link security on - Success 1                     Passed       0.011 seconds
+Set link security on - Success 2                     Passed       0.011 seconds
+Set link security on - Success 3                     Passed       0.011 seconds
+Set link security on - Invalid parameters 1          Passed       0.011 seconds
+Set link security on - Invalid parameters 2          Passed       0.014 seconds
+Set link security on - Invalid parameters 3          Passed       0.011 seconds
+Set link security on - Invalid index                 Passed       0.011 seconds
+Set link security off - Success 1                    Passed       0.011 seconds
+Set link security off - Success 2                    Passed       0.018 seconds
+Set SSP on - Success 1                               Passed       0.011 seconds
+Set SSP on - Success 2                               Passed       0.011 seconds
+Set SSP on - Success 3                               Passed       0.011 seconds
+Set SSP on - Invalid parameters 1                    Passed       0.018 seconds
+Set SSP on - Invalid parameters 2                    Passed       0.011 seconds
+Set SSP on - Invalid parameters 3                    Passed       0.011 seconds
+Set SSP on - Invalid index                           Passed       0.011 seconds
+Set Secure Connections on - Success 1                Passed       0.011 seconds
+Set Secure Connections on - Success 2                Passed       0.011 seconds
+Set Secure Connections on - Invalid params 1         Passed       0.011 seconds
+Set Secure Connections on - Invalid params 2         Passed       0.011 seconds
+Set Secure Connections on - Invalid params 3         Passed       0.011 seconds
+Set Secure Connections on - Invalid index            Passed       0.011 seconds
+Set Secure Connections on - Not supported 1          Passed       0.013 seconds
+Set Secure Connections on - Not supported 2          Passed       0.013 seconds
+Set Secure Connections Only on - Success 1           Passed       0.011 seconds
+Set Secure Connections Only on - Success 2           Passed       0.011 seconds
+Set Low Energy on - Success 1                        Passed       0.013 seconds
+Set Low Energy on - Success 2                        Passed       0.011 seconds
+Set Low Energy on - Success 3                        Passed       0.011 seconds
+Set Low Energy on 5.2 - Success 4                    Passed       0.011 seconds
+Set Low Energy on 6.0 - Success 5                    Passed       0.011 seconds
+Set Low Energy on - Invalid parameters 1             Passed       0.013 seconds
+Set Low Energy on - Invalid parameters 2             Passed       0.011 seconds
+Set Low Energy on - Invalid parameters 3             Passed       0.011 seconds
+Set Low Energy on - Invalid index                    Passed       0.011 seconds
+Set Advertising on - Success 1                       Passed       0.010 seconds
+Set Advertising on - Success 2                       Passed       0.014 seconds
+Set Advertising on - Rejected 1                      Passed       0.011 seconds
+Set Advertising on - Appearance 1                    Passed       0.011 seconds
+Set Advertising on - Local name 1                    Passed       0.015 seconds
+Set Advertising on - Name + Appear 1                 Passed       0.011 seconds
+Set BR/EDR off - Success 1                           Passed       0.011 seconds
+Set BR/EDR on - Success 1                            Passed       0.011 seconds
+Set BR/EDR on - Success 2                            Passed       0.011 seconds
+Set BR/EDR off - Not Supported 1                     Passed       0.013 seconds
+Set BR/EDR off - Not Supported 2                     Passed       0.013 seconds
+Set BR/EDR off - Rejected 1                          Passed       0.011 seconds
+Set BR/EDR off - Rejected 2                          Passed       0.011 seconds
+Set BR/EDR off - Invalid Parameters 1                Passed       0.011 seconds
+Set Local Name - Success 1                           Passed       0.013 seconds
+Set Local Name - Success 2                           Passed       0.009 seconds
+Set Local Name - Success 3                           Passed       0.013 seconds
+Start Discovery - Not powered 1                      Passed       0.013 seconds
+Start Discovery - Invalid parameters 1               Passed       0.010 seconds
+Start Discovery - Not supported 1                    Passed       0.011 seconds
+Start Discovery - Success 1                          Passed       0.011 seconds
+Start Discovery - Success 2                          Passed       0.014 seconds
+Start Discovery - Power Off 1                        Passed       0.016 seconds
+Stop Discovery - Success 1                           Passed       0.014 seconds
+Stop Discovery - BR/EDR (Inquiry) Success 1          Passed       0.013 seconds
+Stop Discovery - Rejected 1                          Passed       0.011 seconds
+Stop Discovery - Invalid parameters 1                Passed       0.010 seconds
+Start Service Discovery - Not powered 1              Passed       0.011 seconds
+Start Service Discovery - Invalid parameters 1       Passed       0.014 seconds
+Start Service Discovery - Not supported 1            Passed       0.011 seconds
+Start Service Discovery - Success 1                  Passed       0.011 seconds
+Start Service Discovery - Success 2                  Passed       0.014 seconds
+Set Device Class - Success 1                         Passed       0.014 seconds
+Set Device Class - Success 2                         Passed       0.011 seconds
+Set Device Class - Invalid parameters 1              Passed       0.011 seconds
+Add UUID - UUID-16 1                                 Passed       0.011 seconds
+Add UUID - UUID-16 multiple 1                        Passed       0.011 seconds
+Add UUID - UUID-16 partial 1                         Passed       0.016 seconds
+Add UUID - UUID-32 1                                 Passed       0.011 seconds
+Add UUID - UUID-32 multiple 1                        Passed       0.011 seconds
+Add UUID - UUID-32 partial 1                         Passed       0.015 seconds
+Add UUID - UUID-128 1                                Passed       0.011 seconds
+Add UUID - UUID-128 multiple 1                       Passed       0.011 seconds
+Add UUID - UUID-128 partial 1                        Passed       0.012 seconds
+Add UUID - UUID mix                                  Passed       0.011 seconds
+Remove UUID - Success 1                              Passed       0.011 seconds
+Remove UUID - All UUID - Success 2                   Passed       0.011 seconds
+Remove UUID - Power Off - Success 3                  Passed       0.011 seconds
+Remove UUID - Power Off and On - Success 4           Passed       0.011 seconds
+Remove UUID - Not Exist - Invalid Params 1           Passed       0.011 seconds
+Load Link Keys - Empty List Success 1                Passed       0.009 seconds
+Load Link Keys - Empty List Success 2                Passed       0.011 seconds
+Load Link Keys - Invalid Parameters 1                Passed       0.011 seconds
+Load Link Keys - Invalid Parameters 2                Passed       0.010 seconds
+Load Link Keys - Invalid Parameters 3                Not Run   
+Load Long Term Keys - Success 1                      Passed       0.013 seconds
+Load Long Term Keys - Success 2                      Passed       0.011 seconds
+Load Long Term Keys - Success 3 (20 with count 1)    Passed       0.011 seconds
+Load Long Term Keys - Success 4 (20 with count 20)   Passed       0.011 seconds
+Load Long Term Keys - Success 5 (Power On and 20 keys) Passed       0.011 seconds
+Load Long Term Keys - Invalid Parameters 1           Passed       0.011 seconds
+Load Long Term Keys - Invalid Parameters 2           Not Run   
+Load Long Term Keys - Invalid Parameters 3           Not Run   
+Load Long Term Keys - Invalid Parameters 4           Passed       0.011 seconds
+Set IO Capability - Invalid Params 1                 Passed       0.010 seconds
+Pair Device - Not Powered 1                          Passed       0.011 seconds
+Pair Device - Power off 1                            Not Run   
+Pair Device - Incorrect transport reject 1           Passed       0.010 seconds
+Pair Device - Incorrect transport reject 2           Passed       0.013 seconds
+Pair Device - Reject on not enabled transport 1      Passed       0.011 seconds
+Pair Device - Reject on not enabled transport 2      Passed       0.011 seconds
+Pair Device - Invalid Parameters 1                   Passed       0.011 seconds
+Pair Device - Invalid Parameters 2                   Passed       0.014 seconds
+Pair Device - Legacy Success 1                       Passed       0.019 seconds
+Pair Device - Legacy Non-bondable 1                  Passed       0.019 seconds
+Pair Device - Sec Mode 3 Success 1                   Passed       0.018 seconds
+Pair Device - Legacy Reject 1                        Passed       0.024 seconds
+Pair Device - Legacy Reject 2                        Passed       0.020 seconds
+Pair Device - Sec Mode 3 Reject 1                    Passed       0.019 seconds
+Pair Device - Sec Mode 3 Reject 2                    Passed       0.019 seconds
+Pair Device - SSP Just-Works Success 1               Passed       0.019 seconds
+Pair Device - SSP Just-Works Success 2               Passed       0.023 seconds
+Pair Device - SSP Just-Works Success 3               Passed       0.020 seconds
+Pair Device - SSP Confirm Success 1                  Passed       0.019 seconds
+Pair Device - SSP Confirm Success 2                  Passed       0.019 seconds
+Pair Device - SSP Confirm Success 3                  Passed       0.023 seconds
+Pair Device - SSP Confirm Reject 1                   Passed       0.019 seconds
+Pair Device - SSP Confirm Reject 2                   Passed       0.024 seconds
+Pair Device - SSP Non-bondable 1                     Passed       0.019 seconds
+Pair Device - SMP over BR/EDR Success 1              Passed       0.023 seconds
+Pair Device - SMP over BR/EDR Success 2              Passed       0.023 seconds
+Pair Device - LE Success 1                           Passed       0.028 seconds
+Pair Device - LE Success 2                           Passed       0.028 seconds
+Pair Device - LE Reject 1                            Passed       0.027 seconds
+Pair Device - LE SC Legacy 1                         Passed       0.026 seconds
+Pair Device - LE SC Success 1                        Passed       0.030 seconds
+Pair Device - LE SC Success 2                        Passed       0.032 seconds
+Pair Device - LE SC Success 3                        Passed       0.031 seconds
+Pairing Acceptor - Legacy 1                          Passed       0.020 seconds
+Pairing Acceptor - Legacy 2                          Passed       0.023 seconds
+Pairing Acceptor - Legacy 3                          Passed       0.041 seconds
+Pairing Acceptor - Link Sec 1                        Passed       0.023 seconds
+Pairing Acceptor - Link Sec 2                        Passed       0.019 seconds
+Pairing Acceptor - SSP 1                             Passed       0.023 seconds
+Pairing Acceptor - SSP 2                             Passed       0.017 seconds
+Pairing Acceptor - SSP 3                             Passed       0.023 seconds
+Pairing Acceptor - SSP 4                             Passed       0.020 seconds
+Pairing Acceptor - SMP over BR/EDR 1                 Passed       0.019 seconds
+Pairing Acceptor - SMP over BR/EDR 2                 Passed       0.020 seconds
+Pairing Acceptor - LE 1                              Passed       0.021 seconds
+Pairing Acceptor - LE 2                              Passed       0.019 seconds
+Pairing Acceptor - LE 3                              Passed       0.021 seconds
+Pairing Acceptor - LE 4                              Passed       0.020 seconds
+Pairing Acceptor - LE 5                              Passed       0.020 seconds
+Unpair Device - Not Powered 1                        Passed       0.011 seconds
+Unpair Device - Invalid Parameters 1                 Passed       0.011 seconds
+Unpair Device - Invalid Parameters 2                 Passed       0.011 seconds
+Disconnect - Invalid Parameters 1                    Passed       0.011 seconds
+Block Device - Invalid Parameters 1                  Passed       0.013 seconds
+Unblock Device - Invalid Parameters 1                Passed       0.011 seconds
+Set Static Address - Success 1                       Passed       0.022 seconds
+Set Static Address - Success 2                       Timed out    2.255 seconds
+Set Static Address - Failure 1                       Passed       0.014 seconds
+Set Static Address - Failure 2                       Passed       0.013 seconds
+Set Scan Parameters - Success                        Passed       0.011 seconds
+Load IRKs - Success 1                                Passed       0.011 seconds
+Load IRKs - Success 2                                Passed       0.011 seconds
+Load IRKs - Invalid Parameters 1                     Passed       0.011 seconds
+Load IRKs - Invalid Parameters 2                     Passed       0.011 seconds
+Load IRKs - Invalid Parameters 3                     Passed       0.011 seconds
+Load IRKs - Not Supported                            Passed       0.013 seconds
+Set Privacy - Success 1                              Passed       0.010 seconds
+Set Privacy - Success 2 (Device Mode)                Passed       0.011 seconds
+Set Privacy - Rejected                               Passed       0.011 seconds
+Set Privacy - Invalid Parameters                     Passed       0.011 seconds
+Get Clock Info - Success                             Passed       0.019 seconds
+Get Clock Info - Fail (Power Off)                    Passed       0.013 seconds
+Get Conn Info - Success                              Passed       0.020 seconds
+Get Conn Info - Not Connected                        Passed       0.011 seconds
+Get Conn Info - Power off                            Passed       2.024 seconds
+Load Connection Parameters - Invalid Params 1        Passed       0.014 seconds
+Add Device - Invalid Params 1                        Passed       0.013 seconds
+Add Device - Invalid Params 2                        Passed       0.013 seconds
+Add Device - Invalid Params 3                        Passed       0.013 seconds
+Add Device - Invalid Params 4                        Passed       0.011 seconds
+Add Device - Success 1                               Passed       0.011 seconds
+Add Device - Success 2                               Passed       0.015 seconds
+Add Device - Success 3                               Passed       0.015 seconds
+Add Device - Success 4                               Passed       0.011 seconds
+Add Device - Success 5                               Passed       0.015 seconds
+Remove Device - Invalid Params 1                     Passed       0.010 seconds
+Remove Device - Invalid Params 2                     Passed       0.011 seconds
+Remove Device - Invalid Params 3                     Passed       0.011 seconds
+Remove Device - Success 1                            Passed       0.014 seconds
+Remove Device - Success 2                            Passed       0.011 seconds
+Remove Device - Success 3                            Passed       1.015 seconds
+Remove Device - Success 4                            Passed       1.015 seconds
+Remove Device - Success 5                            Passed       1.028 seconds
+Remove Device - Success 6 - All Devices              Passed       1.012 seconds
+Add + Remove Device Nowait - Success                 Passed       0.019 seconds
+Read Advertising Features - Invalid parameters       Passed       0.011 seconds
+Read Advertising Features - Invalid index            Passed       0.011 seconds
+Read Advertising Features - Success 1 (No instance)  Passed       0.011 seconds
+Read Advertising Features - Success 2 (One instance) Passed       0.015 seconds
+Add Advertising - Failure: LE off                    Passed       0.011 seconds
+Add Advertising - Invalid Params 1 (AD too long)     Passed       0.011 seconds
+Add Advertising - Invalid Params 2 (Malformed len)   Passed       0.011 seconds
+Add Advertising - Invalid Params 3 (Malformed len)   Passed       0.011 seconds
+Add Advertising - Invalid Params 4 (Malformed len)   Passed       0.011 seconds
+Add Advertising - Invalid Params 5 (AD too long)     Passed       0.013 seconds
+Add Advertising - Invalid Params 6 (ScRsp too long)  Passed       0.011 seconds
+Add Advertising - Invalid Params 7 (Malformed len)   Passed       0.011 seconds
+Add Advertising - Invalid Params 8 (Malformed len)   Passed       0.011 seconds
+Add Advertising - Invalid Params 9 (Malformed len)   Passed       0.011 seconds
+Add Advertising - Invalid Params 10 (ScRsp too long) Passed       0.019 seconds
+Add Advertising - Rejected (Timeout, !Powered)       Passed       0.014 seconds
+Add Advertising - Success 1 (Powered, Add Adv Inst)  Passed       0.010 seconds
+Add Advertising - Success 2 (!Powered, Add Adv Inst) Passed       0.011 seconds
+Add Advertising - Success 3 (!Powered, Adv Enable)   Passed       0.015 seconds
+Add Advertising - Success 4 (Set Adv on override)    Passed       0.011 seconds
+Add Advertising - Success 5 (Set Adv off override)   Passed       0.010 seconds
+Add Advertising - Success 6 (Scan Rsp Dta, Adv ok)   Passed       0.011 seconds
+Add Advertising - Success 7 (Scan Rsp Dta, Scan ok)  Passed       0.016 seconds
+Add Advertising - Success 8 (Connectable Flag)       Passed       0.011 seconds
+Add Advertising - Success 9 (General Discov Flag)    Passed       0.011 seconds
+Add Advertising - Success 10 (Limited Discov Flag)   Passed       0.011 seconds
+Add Advertising - Success 11 (Managed Flags)         Passed       0.011 seconds
+Add Advertising - Success 12 (TX Power Flag)         Passed       0.011 seconds
+Add Advertising - Success 13 (ADV_SCAN_IND)          Passed       0.011 seconds
+Add Advertising - Success 14 (ADV_NONCONN_IND)       Passed       0.011 seconds
+Add Advertising - Success 15 (ADV_IND)               Passed       0.013 seconds
+Add Advertising - Success 16 (Connectable -> on)     Passed       0.011 seconds
+Add Advertising - Success 17 (Connectable -> off)    Passed       0.011 seconds
+Add Advertising - Success 18 (Power -> off, Remove)  Passed       0.015 seconds
+Add Advertising - Success 19 (Power -> off, Keep)    Passed       0.028 seconds
+Add Advertising - Success 20 (Add Adv override)      Passed       0.011 seconds
+Add Advertising - Success 21 (Timeout expires)       Passed       1.034 seconds
+Add Advertising - Success 22 (LE -> off, Remove)     Passed       0.015 seconds
+Add Advertising - Success (Empty ScRsp)              Passed       0.011 seconds
+Add Advertising - Success (ScRsp only)               Passed       0.015 seconds
+Add Advertising - Invalid Params (ScRsp too long)    Passed       0.011 seconds
+Add Advertising - Success (ScRsp appear)             Passed       0.009 seconds
+Add Advertising - Invalid Params (ScRsp appear long) Passed       0.011 seconds
+Add Advertising - Success (Appear is null)           Passed       0.015 seconds
+Add Advertising - Success (Name is null)             Passed       0.011 seconds
+Add Advertising - Success (Complete name)            Passed       0.011 seconds
+Add Advertising - Success (Shortened name)           Passed       0.011 seconds
+Add Advertising - Success (Short name)               Passed       0.011 seconds
+Add Advertising - Success (Name + data)              Passed       0.011 seconds
+Add Advertising - Invalid Params (Name + data)       Passed       0.011 seconds
+Add Advertising - Success (Name+data+appear)         Passed       0.012 seconds
+Adv. connectable & connected (peripheral) - Success  Passed       4.131 seconds
+Adv. non-connectable & connected (peripheral) - Success Passed       2.048 seconds
+Adv. connectable & connected (central) - Success     Passed       0.023 seconds
+Adv. non-connectable & connected (central) - Success Passed       2.089 seconds
+Remove Advertising - Invalid Params 1                Passed       0.011 seconds
+Remove Advertising - Success 1                       Passed       0.011 seconds
+Remove Advertising - Success 2                       Passed       0.010 seconds
+Multi Advertising - Success 1 (Instance Switch)      Passed       1.048 seconds
+Multi Advertising - Success 2 (Add Second Inst)      Passed       1.022 seconds
+Set appearance - BR/EDR only                         Passed       0.011 seconds
+Set appearance - BR/EDR LE                           Passed       0.011 seconds
+Set appearance - LE only                             Passed       0.013 seconds
+Read Ext Controller Info 1                           Passed       0.011 seconds
+Read Ext Controller Info 2                           Passed       0.011 seconds
+Read Ext Controller Info 3                           Passed       0.011 seconds
+Read Ext Controller Info 4                           Passed       0.013 seconds
+Read Ext Controller Info 5                           Passed       0.011 seconds
+Read Local OOB Data - Not powered                    Passed       0.011 seconds
+Read Local OOB Data - Invalid parameters             Passed       0.011 seconds
+Read Local OOB Data - Invalid index                  Passed       0.011 seconds
+Read Local OOB Data - Legacy pairing                 Passed       0.013 seconds
+Read Local OOB Data - Success SSP                    Passed       0.011 seconds
+Read Local OOB Data - Success SC                     Passed       0.011 seconds
+Read Local OOB Ext Data - Invalid index              Passed       0.011 seconds
+Read Local OOB Ext Data - Legacy pairing             Passed       0.013 seconds
+Read Local OOB Ext Data - Success SSP                Passed       0.011 seconds
+Read Local OOB Ext Data - Success SC                 Passed       0.011 seconds
+Device Found - Advertising data - Zero padded        Passed       1.016 seconds
+Device Found - Advertising data - Invalid field      Passed       1.010 seconds
+Read Ext Advertising Features - Success 3 (PHY flags) Passed       0.011 seconds
+Add Ext Advertising - Invalid Params 1 (Multiple Phys) Passed       0.015 seconds
+Add Ext Advertising - Invalid Params 2 (Multiple PHYs) Passed       0.011 seconds
+Add Ext Advertising - Invalid Params 3 (Multiple PHYs) Passed       0.011 seconds
+Add Ext Advertising - Invalid Params 4 (Multiple PHYs) Passed       0.011 seconds
+Add Ext Advertising - Success 1 (Powered, Add Adv Inst) Passed       0.015 seconds
+Add Ext Advertising - Success 2 (!Powered, Add Adv Inst) Passed       0.011 seconds
+Add Ext Advertising - Success 3 (!Powered, Adv Enable) Passed       0.011 seconds
+Add Ext Advertising - Success 4 (Set Adv on override) Passed       0.011 seconds
+Add Ext Advertising - Success 5 (Set Adv off override) Timed out    2.120 seconds
+Add Ext Advertising - Success 6 (Scan Rsp Dta, Adv ok) Passed       0.012 seconds
+Add Ext Advertising - Success 7 (Scan Rsp Dta, Scan ok)  Passed       0.016 seconds
+Add Ext Advertising - Success 8 (Connectable Flag)   Passed       0.011 seconds
+Add Ext Advertising - Success 9 (General Discov Flag) Passed       0.011 seconds
+Add Ext Advertising - Success 10 (Limited Discov Flag) Passed       0.011 seconds
+Add Ext Advertising - Success 11 (Managed Flags)     Passed       0.015 seconds
+Add Ext Advertising - Success 12 (TX Power Flag)     Passed       0.011 seconds
+Add Ext Advertising - Success 13 (ADV_SCAN_IND)      Passed       0.011 seconds
+Add Ext Advertising - Success 14 (ADV_NONCONN_IND)   Passed       0.011 seconds
+Add Ext Advertising - Success 15 (ADV_IND)           Passed       0.015 seconds
+Add Ext Advertising - Success 16 (Connectable -> on) Passed       0.015 seconds
+Add Ext Advertising - Success 17 (Connectable -> off) Passed       0.011 seconds
+Add Ext Advertising - Success 20 (Add Adv override)  Passed       0.011 seconds
+Add Ext Advertising - Success 21 (Timeout expires)   Passed       1.015 seconds
+Add Ext Advertising - Success 22 (LE -> off, Remove) Passed       0.015 seconds
+Add Ext Advertising - Success (Empty ScRsp)          Passed       0.011 seconds
+Add Ext Advertising - Success (ScRsp only)           Passed       0.011 seconds
+Add Ext Advertising - Invalid Params (ScRsp too long) Passed       0.011 seconds
+Add Ext Advertising - Success (ScRsp appear)         Passed       0.011 seconds
+Add Ext Advertising - Invalid Params (ScRsp appear long) Passed       0.011 seconds
+Add Ext Advertising - Success (Appear is null)       Passed       0.011 seconds
+Add Ext Advertising - Success (Name is null)         Passed       0.011 seconds
+Add Ext Advertising - Success (Complete name)        Passed       0.011 seconds
+Add Ext Advertising - Success (Shortened name)       Passed       0.011 seconds
+Add Ext Advertising - Success (Short name)           Passed       0.011 seconds
+Add Ext Advertising - Success (Name + data)          Passed       0.011 seconds
+Add Ext Advertising - Invalid Params (Name + data)   Passed       0.011 seconds
+Add Ext Advertising - Success (Name+data+appear)     Passed       0.011 seconds
+Add Ext Advertising - Success (PHY -> 1M)            Passed       0.011 seconds
+Add Ext Advertising - Success (PHY -> 2M)            Passed       0.011 seconds
+Add Ext Advertising - Success (PHY -> Coded)         Passed       0.011 seconds
+Add Ext Advertising - Success (Ext Pdu Scannable)    Passed       0.008 seconds
+Add Ext Advertising - Success (Ext Pdu Connectable)  Passed       0.011 seconds
+Add Ext Advertising - Success (Ext Pdu Conn Scan)    Passed       0.011 seconds
+Add Ext Advertising - Success (1m Connectable -> on) Passed       0.011 seconds
+Add Ext Advertising - Success (1m Connectable -> off) Passed       0.011 seconds
+Remove Ext Advertising - Invalid Params 1            Passed       0.011 seconds
+Remove Ext Advertising - Success 1                   Passed       0.011 seconds
+Remove Ext Advertising - Success 2                   Passed       0.011 seconds
+Multi Ext Advertising - Success 1                    Passed       1.015 seconds
+Multi Ext Advertising - Success 2 (Add Second Inst)  Passed       0.015 seconds
+Multi Ext Advertising - Success 3 (Add 2 Advs)       Passed       0.011 seconds
+Multi Ext Advertising - Success 4 (Remove Adv)       Passed       0.015 seconds
+Multi Ext Advertising - Success 5 (Remove all)       Passed       0.011 seconds
+Multi Ext Advertising - Success 6 (Add w/o power on) Passed       0.011 seconds
+Multi Ext Advertising - Fail (Add MAX)               Passed       0.015 seconds
+Get PHY Success                                      Passed       0.011 seconds
+Set PHY 2m Success                                   Passed       0.011 seconds
+Set PHY coded Success                                Passed       0.015 seconds
+Set PHY 2m tx success                                Passed       0.011 seconds
+Set PHY 2m rx success                                Passed       0.011 seconds
+Set PHY Invalid Param                                Passed       0.011 seconds
+Start Discovery BREDR LE - (Ext Scan Enable)         Passed       0.011 seconds
+Start Discovery LE - (Ext Scan Enable)               Passed       0.011 seconds
+Start Discovery LE - (Ext Scan Param)                Passed       0.011 seconds
+Stop Discovery - (Ext Scan Disable)                  Passed       0.015 seconds
+Start Discovery - (2m, Scan Param)                   Passed       0.011 seconds
+Start Discovery - (coded, Scan Param)                Passed       0.011 seconds
+Start Discovery - (1m, 2m, coded, Scan Param)        Passed       0.015 seconds
+Ext Device Found - Advertising data - Zero padded    Passed       1.015 seconds
+Ext Device Found - Advertising data - Invalid field  Passed       1.016 seconds
+Ext Adv. connectable & connected (peripheral)        Passed       0.027 seconds
+Ext Adv. non-connectable & connected (peripheral)    Passed       0.023 seconds
+Ext Adv. connectable & connected (central)           Passed       8.235 seconds
+Ext Adv. non-connectable & connected (central)       Passed       6.145 seconds
+Read Controller Capabilities - Invalid parameters    Passed       0.011 seconds
+Read Controller Capabilities - (5.0) Success         Passed       0.011 seconds
+Ext Adv MGMT Params - Unpowered                      Passed       0.014 seconds
+Ext Adv MGMT Params - Invalid parameters             Passed       0.011 seconds
+Ext Adv MGMT Params - Success                        Passed       0.011 seconds
+Ext Adv MGMT Params - (5.0) Success                  Passed       0.011 seconds
+Ext Adv MGMT - Data set without Params               Passed       0.011 seconds
+Ext Adv MGMT - AD Data (5.0) Invalid parameters      Passed       0.011 seconds
+Ext Adv MGMT - AD Data (5.0) Success                 Passed       0.008 seconds
+Ext Adv MGMT - AD Scan Response (5.0) Success        Passed       0.011 seconds
+Ext Adv MGMT - AD Scan Resp - Off and On             Passed       0.015 seconds
+Set Device ID - Success 1                            Passed       0.011 seconds
+Set Device ID - Success 2                            Passed       0.011 seconds
+Set Device ID - Disable                              Passed       0.011 seconds
+Set Device ID - Power off and Power on               Passed       0.011 seconds
+Set Device ID - SSP off and Power on                 Passed       0.011 seconds
+Set Device ID - Invalid Parameter                    Passed       0.013 seconds
+Get Device Flags - Success                           Passed       0.013 seconds
+Get Device Flags - Invalid Parameter                 Passed       0.014 seconds
+Set Device Flags - Success                           Passed       0.015 seconds
+Set Device Flags - Invalid Parameter 1               Passed       0.011 seconds
+Set Device Flags - Invalid Parameter 2               Passed       0.011 seconds
+Set Device Flags - Device not found                  Passed       0.011 seconds
+Suspend - Success 1                                  Passed       0.011 seconds
+Resume - Success 2                                   Passed       0.015 seconds
+Suspend - Success 3 (Device in WL)                   Passed       0.021 seconds
+Suspend - Success 4 (Advertising)                    Passed       0.011 seconds
+Suspend - Success 5 (Pairing - Legacy)               Passed       1.022 seconds
+Suspend - Success 6 (Pairing - SSP)                  Passed       1.025 seconds
+Suspend - Success 7 (Suspend/Force Wakeup)           Passed       0.013 seconds
+Suspend - Success 8 (Discovery/Suspend)              Passed       1.015 seconds
+Resume - Success 9 (Discovery/Suspend/Resume)        Passed       3.019 seconds
+Resume - Success 10 (Multiple Suspend/Resume)        Passed       4.019 seconds
+Read Exp Feature - Success                           Passed       0.011 seconds
+Read Exp Feature - Success (Index None)              Failed       0.011 seconds
+Set Exp Feature - Offload Codec                      Passed       0.011 seconds
+Set Exp Feature - Disable all                        Passed       0.011 seconds
+Set Exp Feature - Invalid params                     Passed       0.011 seconds
+Set Exp Feature - Unknown feature                    Passed       0.010 seconds
+LL Privacy - Add Device 1 (Add to AL)                Passed       0.015 seconds
+LL Privacy - Add Device 2 (2 Devices to AL)          Failed       0.017 seconds
+LL Privacy - Add Device 3 (AL is full)               Failed       0.015 seconds
+LL Privacy - Add Device 4 (Disable Adv)              Passed       0.015 seconds
+LL Privacy - Set Flags 1 (Add to RL)                 Failed       2.039 seconds
+LL Privacy - Set Flags 2 (Enable RL)                 Failed       2.048 seconds
+LL Privacy - Set Flags 3 (2 Devices to RL)           Failed       2.052 seconds
+LL Privacy - Set Flags 4 (RL is full)                Failed       6.152 seconds
+LL Privacy - Set Flags 5 (Multi Adv)                 Passed     -71.554 seconds
+LL Privacy - Set Flags 6 (Multi Dev and Multi Adv)   Not Run   
+LL Privacy - Remove Device 1 (Remove from AL)        Not Run   
+LL Privacy - Remove Device 2 (Remove from RL)        Not Run   
+LL Privacy - Remove Device 3 (Disable RL)            Not Run   
+LL Privacy - Remove Device 4 (Disable Adv)           Not Run   
+LL Privacy - Remove Device 5 (Multi Adv)             Not Run   
+LL Privacy - Start Discovery 1 (Disable RL)          Not Run   
+LL Privacy - Start Discovery 2 (Disable RL)          Not Run   
+LL Privacy - Advertising 1 (Scan Result)             Not Run   
+LL Privacy - Acceptor 1                              Not Run   
+LL Privacy - Acceptor 2                              Not Run   
+LL Privacy - Pair 1                                  Not Run   
+LL Privacy - Pair 2 (Add to AL)                      Not Run   
+LL Privacy - Unpair 1                                Not Run   
+LL Privacy - Unpair 2 (Remove from AL)               Not Run   
+LL Privacy - Set Device Flag 1 (Device Privacy)      Not Run   
+HCI Devcoredump - Dump Complete                      Not Run   
+HCI Devcoredump - Dump Abort                         Not Run   
+HCI Devcoredump - Dump Timeout                       Not Run   
+Total: 494, Passed: 462 (93.5%), Failed: 9, Not Run: 23
+### kernel
+[    2.611179] Bluetooth: hci0: Opcode 0x0c52 failed: -19
+[    9.243774] Bluetooth: hci0: Opcode 0x1405 failed: -110
+[   13.781246] Bluetooth: hci0: Opcode 0x2005 failed: -19
+[   24.540125] Bluetooth: hci0: Opcode 0x200a failed: -19
+[   25.564147] Bluetooth: hci0: Opcode 0x200a failed: -19
+[   31.211465] Bluetooth: hci0: Opcode 0x203c failed: -38
+[   36.891764] Bluetooth: hci0: Opcode 0x2039 failed: -110
+[   38.939773] Bluetooth: hci0: Opcode 0x203c failed: -110
+[   40.987801] Bluetooth: hci0: Opcode 0x2039 failed: -110
+[   43.035774] Bluetooth: hci0: Opcode 0x203c failed: -110
+[   43.075793] Bluetooth: hci0: Opcode 0x2039 failed: -19
+[   45.083797] Bluetooth: hci0: Opcode 0x203c failed: -110
+[   47.131802] Bluetooth: hci0: Opcode 0x2039 failed: -110
+[   49.179805] Bluetooth: hci0: Opcode 0x203c failed: -110
+[   59.713460] Bluetooth: hci0: Opcode 0x2041 failed: -19
+[   59.730859] Bluetooth: hci0: Opcode 0x2041 failed: -19
+[   59.760982] Bluetooth: hci0: Opcode 0x202d failed: -19
+[   61.787810] Bluetooth: hci0: Opcode 0x2041 failed: -110
+[   61.800945] Bluetooth: hci0: Opcode 0x202d failed: -19
+[   63.835802] Bluetooth: hci0: Opcode 0x2041 failed: -110
+[   63.848479] Bluetooth: hci0: Opcode 0x202d failed: -19
+[   65.883830] Bluetooth: hci0: Opcode 0x2041 failed: -110
+[   65.917283] Bluetooth: hci0: Opcode 0x2011 failed: -19
+[   67.931794] Bluetooth: hci0: Opcode 0x2028 failed: -110
+[   69.979801] Bluetooth: hci0: Opcode 0x202d failed: -110
+[   72.028073] Bluetooth: hci0: Opcode 0x2041 failed: -110
+[   72.053592] Bluetooth: hci0: Opcode 0x204e failed: -19
+[   74.075814] Bluetooth: hci0: Opcode 0x202d failed: -110
+[   76.123777] Bluetooth: hci0: Opcode 0x2039 failed: -110
+[   78.172188] Bluetooth: hci0: Opcode 0x203c failed: -110
+[   80.219823] Bluetooth: hci0: Opcode 0x2039 failed: -110
+[   82.267880] Bluetooth: hci0: Opcode 0x203c failed: -110
+[   84.315757] Bluetooth: hci0: Opcode 0x2041 failed: -110
+### end
+[   85.098498] reboot: Power down
