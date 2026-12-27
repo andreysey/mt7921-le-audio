@@ -1,0 +1,52 @@
+driver: original 893670D7AFD97BB65B14E7B, BlueZ bluetoothctl: 5.88, sound server: PulseAudio (on PipeWire 1.6.12)
+firmware: Build Time: 20261207091133
+  connected over LE Audio after 11 s (try 1)
+round 1: opened, closed, ok
+round 2: opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1
+  connected over LE Audio after 72 s (try 4)
+round 3: NOT opened, closed, ok
+round 4: opened, closed, ok
+round 5: opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1
+  connected over LE Audio after 21 s (try 2)
+round 6: NOT opened, closed, ok
+round 7: opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1
+  connected over LE Audio after 74 s (try 4)
+round 8: NOT opened, closed, ok
+round 9: NOT opened, closed, ok
+round 10: NOT opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1
+  connected over LE Audio after 73 s (try 4)
+round 11: opened, closed, ok
+round 12: opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1
+  connected over LE Audio after 74 s (try 4)
+round 13: NOT opened, closed, ok
+round 14: opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1
+  connected over LE Audio after 74 s (try 4)
+round 15: NOT opened, closed, ok
+round 16: opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1
+  connected over LE Audio after 71 s (try 4)
+round 17: NOT opened, closed, ok
+round 18: opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1
+  connected over LE Audio after 73 s (try 4)
+round 19: NOT opened, closed, ok
+round 20: opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1
+  connected over LE Audio after 74 s (try 4)
+round 21: NOT opened, closed, ok
+round 22: opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1
+  connected over LE Audio after 72 s (try 4)
+round 23: NOT opened, closed, ok
+round 24: opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1
+  connected over LE Audio after 74 s (try 4)
+round 25: NOT opened, closed, ok
+round 26: opened, closed, EVENT: missing confirmation caught by patch 0, chip reset by patch 0, Remove CIG refused 1, CRASH 1
+  crashes 8 s later: 1

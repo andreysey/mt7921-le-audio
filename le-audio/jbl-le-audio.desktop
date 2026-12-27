@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=JBL LE Audio
+Comment=Puts the JBL headphones on LE Audio after login
+Exec=sh -c "$HOME/le-audio/le-audio-login.sh"
+Icon=audio-headphones
+Terminal=false
+X-KDE-autostart-phase=2

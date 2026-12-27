@@ -1,0 +1,13 @@
+# private or large: never add
+*.wav
+*.btsnoop
+*.coredump
+*.img
+keys/
+recordings/
+crash-2*/
+.wifi-*
+result-*/**/pipewire.txt
+result-*/**/wireplumber.txt
+*.ko
+*.o

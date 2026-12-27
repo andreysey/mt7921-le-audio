@@ -1,0 +1,33 @@
+bluetoothd (BlueZ 5.87+1.git8750129efca8-2.fc45, terra) crashes, 2026-12-27
+
+== 18:26:19
+#0  0x0000563d2ec451a8 setup_free.lto_priv.0 (bluetoothd + 0xcb1a8)
+#1  0x0000563d2ec475b9 bap_config_setup (bluetoothd + 0xcd5b9)
+#2  0x0000563d2ec47646 bap_config (bluetoothd + 0xcd646)
+#3  0x0000563d2ec4781e bap_select_complete (bluetoothd + 0xcd81e)
+#4  0x0000563d2ebf6f19 pac_select_cb (bluetoothd + 0x7cf19)
+#5  0x0000563d2ebf66ce endpoint_reply (bluetoothd + 0x7c6ce)
+#6  0x00007fa1f9f43b92 complete_pending_call_and_unlock.lto_priv.0 (libdbus-1.so.3 + 0x2ab92)
+#7  0x00007fa1f9f48845 dbus_connection_dispatch (libdbus-1.so.3 + 0x2f845)
+#8  0x0000563d2ecc43a8 message_dispatch.lto_priv.0 (bluetoothd + 0x14a3a8)
+#9  0x00007fa1fa067f94 g_idle_dispatch (libglib-2.0.so.0 + 0xf6f94)
+#10 0x00007fa1fa06a5a4 g_main_context_dispatch_unlocked (libglib-2.0.so.0 + 0xf95a4)
+#11 0x00007fa1fa06ba28 g_main_context_iterate_unlocked.isra.0 (libglib-2.0.so.0 + 0xfaa28)
+#12 0x00007fa1fa06bc57 g_main_loop_run (libglib-2.0.so.0 + 0xfac57)
+#13 0x0000563d2ebefd77 main (bluetoothd + 0x75d77)
+#14 0x00007fa1f9d44341 __libc_start_call_main (libc.so.6 + 0x7d341)
+#15 0x00007fa1f9d44458 __libc_start_main@@GLIBC_2.34 (libc.so.6 + 0x7d458)
+#16 0x0000563d2ebf1365 _start (bluetoothd + 0x77365)
+
+== 18:27:43
+#0  0x000055ec7d68a060 bap_ucast_detach (bluetoothd + 0x170060)
+#1  0x000055ec7d681a80 notify_cb (bluetoothd + 0x167a80)
+#2  0x000055ec7d675b33 can_read_data.lto_priv.1 (bluetoothd + 0x15bb33)
+#3  0x000055ec7d6b0a95 watch_callback.lto_priv.0 (bluetoothd + 0x196a95)
+#4  0x00007f4d755c15a4 g_main_context_dispatch_unlocked (libglib-2.0.so.0 + 0xf95a4)
+#5  0x00007f4d755c2a28 g_main_context_iterate_unlocked.isra.0 (libglib-2.0.so.0 + 0xfaa28)
+#6  0x00007f4d755c2c57 g_main_loop_run (libglib-2.0.so.0 + 0xfac57)
+#7  0x000055ec7d58fd77 main (bluetoothd + 0x75d77)
+#8  0x00007f4d7529b341 __libc_start_call_main (libc.so.6 + 0x7d341)
+#9  0x00007f4d7529b458 __libc_start_main@@GLIBC_2.34 (libc.so.6 + 0x7d458)
+#10 0x000055ec7d591365 _start (bluetoothd + 0x77365)

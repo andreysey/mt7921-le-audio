@@ -1,0 +1,5 @@
+FROM quay.io/fedora/fedora:45
+RUN dnf -y -q install gcc make autoconf automake libtool git-core pkgconf-pkg-config glib2-devel dbus-devel libical-devel readline-devel alsa-lib-devel json-c-devel busybox cpio kmod diffutils >/dev/null 2>&1 && dnf clean all >/dev/null
+RUN git -c advice.detachedHead=false clone -q --depth 1 -b 5.87 https://github.com/bluez/bluez.git /bluez
+RUN cd /bluez && (./bootstrap && ./configure --enable-testing --enable-tools --disable-systemd --disable-udev --disable-cups --disable-obex --disable-manpages --disable-mesh) >/tmp/conf.log 2>&1 || { tail -20 /tmp/conf.log; exit 1; }
+RUN cd /bluez && make -s -j12 tools/iso-tester tools/mgmt-tester tools/sco-tester >/tmp/make.log 2>&1 || { tail -20 /tmp/make.log; exit 1; }

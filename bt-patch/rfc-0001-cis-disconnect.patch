@@ -1,0 +1,121 @@
+Date: Sun, 27 Dec 2026 15:16:07 +0100
+Subject: [RFC PATCH] Bluetooth: hci_sync: recover when a CIS disconnect is not
+ confirmed
+
+A MediaTek MT7921 (13d3:3563) sometimes accepts HCI_Disconnect for a CIS
+but does not send the Disconnection Complete event. The host gives up
+after HCI_CMD_TIMEOUT and deletes the connection, while the CIS is still
+open in the controller. LE Remove CIG is then refused with Command
+Disallowed. In one btmon recording the host configured the same CIG
+again after that, and the controller crashed about 1.1 s later.
+
+The event can also just be late. It has been seen to arrive after 2.7
+seconds, and everything worked normally after that. So wait up to 5
+seconds for a CIS.
+
+In other recordings the missing event arrived as soon as the ACL was
+disconnected. Do that when the CIS disconnect times out, and reset the
+controller if the ACL disconnect is not confirmed either. The headset is
+disconnected in this case and has to reconnect.
+
+Tested in a virtual machine with the real controller passed through over
+USB, opening and closing two CISes repeatedly. "Missing" means that the
+host gave up waiting for the event:
+
+  7.3.9 original:  75 rounds, 28 missing, 28 controller crashes
+  7.3.9 patched:   80 rounds, 30 missing,  0 controller crashes
+  7.4 original:    16 rounds,  6 missing,  6 controller crashes
+  7.4 patched:     20 rounds,  5 missing,  0 controller crashes
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+---
+ net/bluetooth/hci_sync.c | 49 ++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 49 insertions(+)
+
+diff --git a/net/bluetooth/hci_sync.c b/net/bluetooth/hci_sync.c
+index e78fb4b..556aa46 100644
+--- a/net/bluetooth/hci_sync.c
++++ b/net/bluetooth/hci_sync.c
+@@ -6217,6 +6217,11 @@ int hci_stop_discovery_sync(struct hci_dev *hdev)
+ 	return 0;
+ }
+ 
++/* Some controllers need more than HCI_CMD_TIMEOUT to confirm that a CIS is
++ * disconnected. Do not send other commands for the CIG in the meantime.
++ */
++#define HCI_CIS_DISCONN_TIMEOUT	msecs_to_jiffies(5000)
++
+ static int hci_disconnect_sync(struct hci_dev *hdev, struct hci_conn *conn,
+ 			       u8 reason)
+ {
+@@ -6246,6 +6251,8 @@ static int hci_disconnect_sync(struct hci_dev *hdev, struct hci_conn *conn,
+ 		return __hci_cmd_sync_status_sk(hdev, HCI_OP_DISCONNECT,
+ 						sizeof(cp), &cp,
+ 						HCI_EV_DISCONN_COMPLETE,
++						conn->type == CIS_LINK ?
++						HCI_CIS_DISCONN_TIMEOUT :
+ 						HCI_CMD_TIMEOUT, NULL);
+ 
+ 	return __hci_cmd_sync_status(hdev, HCI_OP_DISCONNECT, sizeof(cp), &cp,
+@@ -6370,8 +6377,37 @@ static int hci_reject_conn_sync(struct hci_dev *hdev, struct hci_conn *conn,
+ 				     sizeof(cp), &cp, HCI_CMD_TIMEOUT);
+ }
+ 
++/* Some controllers accept HCI_Disconnect for a CIS but never send the
++ * Disconnection Complete event. The CIS is then still open in the controller
++ * while the host has given up on it: LE Remove CIG is refused, and configuring
++ * the same CIG again has been seen to crash the controller. Closing the ACL
++ * also closes its CISes, so do that to get back in sync, and reset the
++ * controller if it does not confirm that either.
++ */
++static void hci_cis_disconnect_timeout(struct hci_dev *hdev,
++				       struct hci_conn *acl)
++{
++	u16 handle = acl->handle;
++	int err;
++
++	/* Already closing, which closes the CISes too */
++	if (acl->state != BT_CONNECTED)
++		return;
++
++	bt_dev_warn(hdev, "CIS disconnect timed out, disconnecting ACL 0x%4.4x",
++		    handle);
++
++	err = hci_disconnect_sync(hdev, acl, HCI_ERROR_REMOTE_USER_TERM);
++	if (err != -ETIMEDOUT)
++		return;
++
++	bt_dev_err(hdev, "ACL 0x%4.4x disconnect timed out, resetting", handle);
++	hci_reset_dev(hdev);
++}
++
+ int hci_abort_conn_sync(struct hci_dev *hdev, struct hci_conn *conn, u8 reason)
+ {
++	struct hci_conn *acl = NULL;
+ 	int err = 0;
+ 	u16 handle = conn->handle;
+ 	bool disconnect = false;
+@@ -6380,7 +6416,20 @@ int hci_abort_conn_sync(struct hci_dev *hdev, struct hci_conn *conn, u8 reason)
+ 	switch (conn->state) {
+ 	case BT_CONNECTED:
+ 	case BT_CONFIG:
++		if (conn->type == CIS_LINK) {
++			hci_dev_lock(hdev);
++			if (hci_conn_valid(hdev, conn) && conn->parent)
++				acl = hci_conn_get(conn->parent);
++			hci_dev_unlock(hdev);
++		}
++
+ 		err = hci_disconnect_sync(hdev, conn, reason);
++
++		if (acl) {
++			if (err == -ETIMEDOUT)
++				hci_cis_disconnect_timeout(hdev, acl);
++			hci_conn_put(acl);
++		}
+ 		break;
+ 	case BT_CONNECT:
+ 		err = hci_connect_cancel_sync(hdev, conn, reason);
+-- 
+2.56.1
+

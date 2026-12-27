@@ -1,0 +1,25 @@
+Signal now: links 3 types ['0x80', '0x82', '0x82'] signal [-84] dBm
+== 13 repeats 13:41:21
+  2s   93.0 Mbit/s  router    7.8 ms  headphones -77 dBm  active rtn13 active rtn13 
+  7s  129.7 Mbit/s  router   10.5 ms  headphones -78 dBm  active rtn13 active rtn13 
+ 12s  136.2 Mbit/s  router    4.9 ms  headphones -77 dBm  active rtn13 active rtn13 
+ 17s  109.8 Mbit/s  router    7.3 ms  headphones -78 dBm  active rtn13 active rtn13 
+ 21s  121.7 Mbit/s  router    9.3 ms  headphones -78 dBm  active rtn13 active rtn13 
+== 5 repeats 13:42:08
+  2s  144.0 Mbit/s  router   13.0 ms  headphones -78 dBm  active rtn5 active rtn5 
+  7s  114.3 Mbit/s  router    7.1 ms  headphones -77 dBm  active rtn5 active rtn5 
+ 12s  120.2 Mbit/s  router   11.9 ms  headphones -78 dBm  active rtn5 active rtn5 
+ 16s  119.1 Mbit/s  router   10.9 ms  headphones -77 dBm  active rtn5 active rtn5 
+ 21s  140.0 Mbit/s  router    5.2 ms  headphones -78 dBm  active rtn5 active rtn5 
+== 13 repeats 13:42:55
+  2s  142.3 Mbit/s  router    4.7 ms  headphones -78 dBm  active rtn13 active rtn13 
+  7s  124.9 Mbit/s  router    3.2 ms  headphones -77 dBm  active rtn13 active rtn13 
+ 12s  151.5 Mbit/s  router    3.4 ms  headphones -77 dBm  active rtn13 active rtn13 
+ 17s  150.9 Mbit/s  router    2.9 ms  headphones -78 dBm  active rtn13 active rtn13 
+ 21s  151.0 Mbit/s  router    2.1 ms  headphones -78 dBm  active rtn13 active rtn13 
+== 5 repeats 13:43:42
+  2s  151.0 Mbit/s  router    2.7 ms  headphones -77 dBm  active rtn5 active rtn5 
+  7s  124.3 Mbit/s  router    3.3 ms  headphones -77 dBm  active rtn5 active rtn5 
+ 12s  134.3 Mbit/s  router    2.9 ms  headphones -77 dBm  active rtn5 active rtn5 
+ 17s  129.5 Mbit/s  router    3.9 ms  headphones -78 dBm  active rtn5 active rtn5 
+ 21s  138.1 Mbit/s  router    3.4 ms  headphones -77 dBm  active rtn5 active rtn5 

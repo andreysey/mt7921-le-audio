@@ -1,0 +1,14 @@
+[Unit]
+Description=Use newer MediaTek Bluetooth firmware until Bazzite includes it
+DefaultDependencies=no
+After=systemd-remount-fs.service
+Before=systemd-udevd.service systemd-udev-trigger.service sysinit.target
+ConditionPathExists=/etc/le-audio-firmware/start.sh
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/sh /etc/le-audio-firmware/start.sh
+
+[Install]
+WantedBy=sysinit.target

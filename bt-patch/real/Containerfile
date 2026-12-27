@@ -1,0 +1,3 @@
+FROM quay.io/fedora/fedora:45
+RUN dnf -y -q --setopt=install_weak_deps=False install bluez pipewire wireplumber pipewire-pulseaudio pipewire-plugin-libcamera- pipewire-utils pulseaudio-utils dbus-daemon busybox kmod procps-ng util-linux python3 iproute >/tmp/d.log 2>&1 || dnf -y -q --setopt=install_weak_deps=False install bluez pipewire wireplumber pipewire-pulseaudio pipewire-utils pulseaudio-utils dbus-daemon busybox kmod procps-ng util-linux python3 >/tmp/d.log 2>&1 || { tail -20 /tmp/d.log; exit 1; }
+RUN dnf clean all >/dev/null; rpm -q bluez pipewire wireplumber liblc3; ls /usr/lib64/spa-0.2/bluez5/

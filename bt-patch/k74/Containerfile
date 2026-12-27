@@ -1,0 +1,3 @@
+FROM quay.io/fedora/fedora:rawhide
+RUN dnf -y -q --setopt=install_weak_deps=False install gcc make binutils elfutils-libelf kmod xz diffutils findutils perl-interpreter >/tmp/d.log 2>&1 || { tail -20 /tmp/d.log; exit 1; }
+RUN gcc --version | head -1; rpm -q binutils

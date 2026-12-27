@@ -1,0 +1,35 @@
+driver: patched, Linux 7.4.0-59.fc46.x86_64, C0C38CEC976726698F823B1, BlueZ bluetoothctl: 5.88, sound server: PulseAudio (on PipeWire 1.6.12)
+firmware: Build Time: 20261207091133
+  connected over LE Audio after 11 s (try 1)
+round 1: opened, closed, ok
+round 2: NOT opened, closed, ok
+round 3: NOT opened, closed, ok
+round 4: NOT opened, closed, ok
+round 5: opened, closed, ok
+round 6: opened, NOT closed, ok
+round 7: opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 8: NOT opened, closed, ok
+round 9: opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 10: NOT opened, closed, ok
+round 11: opened, NOT closed, ok
+round 12: opened, NOT closed, ok
+round 13: opened, closed, ok
+round 14: NOT opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 11 s (try 1)
+round 15: NOT opened, closed, ok
+round 16: opened, closed, ok
+round 17: opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 18: NOT opened, closed, ok
+round 19: opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 20: NOT opened, closed, ok
+Summary (patched): 8 good rounds, 5 events, 5 caught by the patch, 0 resets, 0 crashes
+kernel problems: 0

@@ -1,0 +1,3 @@
+FROM localhost/bt-tester
+RUN dnf -y -q install libasan >/dev/null 2>&1
+RUN cd /bluez && make -s clean >/dev/null 2>&1; make -s -j12 CFLAGS='-g -O1 -fsanitize=address -fno-omit-frame-pointer' LDFLAGS='-fsanitize=address' tools/iso-tester >/tmp/asan.log 2>&1 || { tail -20 /tmp/asan.log; exit 1; }

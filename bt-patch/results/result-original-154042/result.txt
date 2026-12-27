@@ -1,0 +1,45 @@
+driver: original 893670D7AFD97BB65B14E7B, BlueZ bluetoothctl: 5.88, sound server: PulseAudio (on PipeWire 1.6.12)
+firmware: Build Time: 20261207091133
+  connected over LE Audio after 11 s (try 1)
+round 1: opened, closed, ok
+round 2: opened, closed, ok
+round 3: opened, closed, ok
+round 4: opened, closed, ok
+round 5: opened, closed, ok
+round 6: opened, closed, ok
+round 7: opened, closed, ok
+round 8: opened, closed, ok
+round 9: opened, closed, ok
+round 10: opened, closed, ok
+round 11: opened, closed, ok
+round 12: opened, closed, ok
+round 13: opened, closed, ok
+round 14: opened, closed, ok
+round 15: opened, closed, ok
+round 16: opened, closed, ok
+round 17: opened, closed, ok
+round 18: opened, closed, ok
+round 19: opened, closed, ok
+round 20: opened, closed, ok
+round 21: opened, closed, ok
+round 22: opened, closed, ok
+round 23: opened, closed, ok
+round 24: opened, closed, ok
+round 25: opened, closed, ok
+round 26: opened, closed, ok
+round 27: opened, closed, ok
+round 28: opened, closed, ok
+round 29: opened, closed, ok
+round 30: opened, closed, ok
+round 31: opened, closed, ok
+round 32: opened, closed, ok
+round 33: opened, closed, ok
+round 34: opened, closed, ok
+round 35: opened, closed, ok
+round 36: opened, closed, ok
+round 37: opened, closed, ok
+round 38: opened, closed, ok
+round 39: opened, closed, ok
+round 40: opened, closed, ok
+Summary (original): 40 good rounds, 0 events, 0 caught by the patch, 0 resets, 0 crashes
+kernel problems: 0

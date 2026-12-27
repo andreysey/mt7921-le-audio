@@ -1,0 +1,13 @@
+[Unit]
+Description=Use the test Bluetooth firmware for this start only
+DefaultDependencies=no
+After=systemd-remount-fs.service
+Before=systemd-udevd.service systemd-udev-trigger.service sysinit.target
+ConditionPathExists=/etc/le-audio-firmware/once
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'rm /etc/le-audio-firmware/once && echo -n /etc/le-audio-firmware > /sys/module/firmware_class/parameters/path'
+
+[Install]
+WantedBy=sysinit.target

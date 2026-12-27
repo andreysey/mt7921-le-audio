@@ -1,0 +1,8 @@
+driver: patched A53ACCF42623BAEB01FB490, BlueZ bluetoothctl: 5.88, sound server: PulseAudio (on PipeWire 1.6.12)
+firmware: Build Time: 20261207091133
+  connected over LE Audio after 11 s (try 1)
+round 1: opened, closed, ok
+round 2: opened, closed, ok
+round 3: opened, closed, ok
+Summary (patched): 3 good rounds, 0 events, 0 caught by the patch, 0 resets, 0 crashes
+kernel problems: 0

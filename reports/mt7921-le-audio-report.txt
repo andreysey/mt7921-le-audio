@@ -1,0 +1,168 @@
+Hi,
+
+I see two problems on an MT7921 combo card when LE Audio unicast is used.
+
+1. While CIS are established, 2.4 GHz Wi-Fi on the same card almost stops.
+2. When the CIS are closed, the controller sometimes does not send Disconnect Complete and
+   then crashes. An RFC patch for the host side is attached to the mail. It avoids the crash in my
+   tests, but the missing event itself needs a firmware fix.
+
+Hardware and software
+- ASUS Vivobook M3401QC, MT7921 PCIe 14c3:7961, Bluetooth USB 13d3:3563
+- Bluetooth firmware 20261207091133 (problem 2 also seen with 20260224111243)
+- Wi-Fi firmware: HW/SW 0x8a108a10, build 20260224110909a, WM build 20260224110949
+- Kernel 7.3.9-ogc1.1.fc45 (Bazzite, not a vanilla kernel), mt7921e disable_aspm=Y
+- BlueZ 5.87, PipeWire 1.6.12, WirePlumber 0.5.18
+- Headset: JBL Tune 670NC, one LE ACL and two CIS (left, right)
+
+Problem 1: Wi-Fi throughput
+
+The access point is Wi-Fi 6, signal about -60 to -65 dBm, headset next to the
+laptop. TCP over the internet, 5 to 7 s per sample, 2 samples unless noted.
+
+  Band     Bluetooth audio                     Down Mbit/s   Up Mbit/s   Ping to AP
+  2.4 GHz  A2DP AAC playing                    29            53 to 61    4 to 7 ms
+  2.4 GHz  CIS, 48 kHz 7.5 ms, SDU 117, RTN 13 0.1 to 0.2    0 to 0.3    390 to 540 ms
+  2.4 GHz  CIS, 24 kHz 10 ms, SDU 60, RTN 2    0 to 0.1      0.4 to 0.8  230 to 330 ms
+  2.4 GHz  CIS closed (2 single samples)       48, 80        -           13 to 16 ms
+  5 GHz    CIS, 48 kHz 7.5 ms, SDU 117, RTN 13 about 140     -           2 to 6 ms
+
+- RTN 2 and 5 with 48 kHz, SDU 117 were just as slow on 2.4 GHz (0.4 to 1.7 Mbit/s).
+- The headset signal does not seem to matter: on 5 GHz, throughput was the same at -78 dBm.
+- On 5 GHz, throughput drops to 4 to 40 Mbit/s for 5 to 10 s during each Wi-Fi background
+  scan. With the BSSID fixed in NetworkManager there are no scans and no drops.
+- In another 2.4 GHz test, the CIS were closed but the controller crashed at the
+  same time (problem 2), so I left those numbers out.
+
+The audio needs only about 250 kbit/s, and A2DP on the same band works, so this looks like
+a coexistence scheduling problem with CIS.
+
+Steps: connect to a 2.4 GHz access point, connect an LE Audio headset, play audio
+(silence is enough), measure throughput and ping. Stop, close the CIS, measure again.
+
+Problem 2: Disconnect Complete for a CIS is late or missing, then coredump
+
+Test: open both CIS, play silence for some seconds, close them, repeat. A TCP download was
+running. btmon was recording, no other HCI tool was in use. Firmware 20261207091133.
+
+  Wi-Fi 2.4 GHz: 10 rounds, all fine
+  Wi-Fi 5 GHz:    7 rounds, 2 rounds with late Disconnect Complete, coredump in round 7
+
+Normally Disconnect Complete for a CIS arrives 33 to 59 ms after the command. In two
+5 GHz rounds it took 359 and 409 ms, and 3178 and 1142 ms. In the crash round it never came:
+
+  15:02:50.571977 < Disconnect, handle 1024 (CIS)
+  15:02:50.572256 > Command Status: Success
+                    (no Disconnect Complete)
+  15:02:52.641042 < Disconnect, handle 1025 (CIS)
+  15:02:52.641289 > Command Status: Success
+                    (no Disconnect Complete)
+  15:02:54.681259 < LE Remove CIG, CIG 0
+  15:02:54.681651 > Command Complete: Command Disallowed (0x0c)
+  15:02:55.124963 < LE Set CIG Parameters, CIG 0
+  15:02:55.125395 > Command Complete: Success
+  15:02:55.125544 < LE Set CIG Parameters, CIG 0
+  15:02:55.126143 > Command Complete: Success
+  15:02:56.25       coredump starts
+
+My reading, which may be wrong:
+- The controller accepts the Disconnect but does not finish it, although it still answers
+  other commands.
+- The host waits 2 s for each Disconnect Complete (HCI_CMD_TIMEOUT), then goes on. Remove
+  CIG is then refused, because the controller still has the CIS open.
+- The host then configures the same CIG again. The controller accepts this and crashes
+  about 1.1 s later. I don't know if this command triggers the crash.
+
+From the coredump (I have the full file, 840 KB):
+
+  <EXCEPTION> , BGF0, id=0x4 idle, isr=0x92C9CE, irq=0x2, lr=0x94FF86, ipc=0x94FF8E,
+  eva=0x94FF8E, swid=0x5308, itype=0x530800E2, exception type: ABT
+
+Earlier on the same day I saw the same kernel messages, without a btmon recording:
+
+  11:56 firmware 20260224111243: Opcode 0x2065 failed: -16, coredump 1.2 s later
+  14:35 firmware 20261207091133: Opcode 0x2065 failed: -16, coredump 1.3 s later
+        (a script of mine sent HCI Read RSSI at about that time)
+
+So the newer firmware does not fix it. After a coredump the controller resets over USB and
+comes back.
+
+RFC patch and test
+
+The patch waits up to 5 s instead of 2 s for the Disconnect Complete of a CIS. If it still
+does not come, the host disconnects the ACL, which also closes the CIS. If that is not
+confirmed either, it resets the controller (this never happened with the real controller,
+only with an emulated one).
+
+I tested it in a virtual machine with the real controller passed through over USB, because
+Secure Boot does not allow my own modules on the laptop. Each round opens both CIS, plays
+silence and closes them. The host's Wi-Fi was connected on 5 GHz, without a test download.
+BlueZ 5.88, firmware 20261207091133. "Original" is the same source built the same way,
+without the patch. "Missing" means that the host gave up waiting.
+
+  Kernel                    Driver     Rounds  Missing  Coredumps  Usual reconnect time
+  7.3.9-ogc1.1.fc45         original   75      28       28         73 s
+  7.3.9-ogc1.1.fc45         patched    80      30        0         12 s
+  7.4.0-59.fc46 (Fedora)    original   16       6        6         74 s
+  7.4.0-59.fc46 (Fedora)    patched    20       5        0         12 s
+
+The reconnect times include fixed waits in my script, so only the difference is useful.
+
+Limits and side effects:
+- The headset still disconnects when the event is missing, and has to reconnect.
+- Closing can take longer, and other HCI commands wait during that time. In 5 of the 100
+  patched rounds the CIS were still open after 7 s, in none of the 91 original rounds. In
+  the three such rounds on 7.4 both events came, but after 7.5 to 8.6 s in total.
+- In about half of the rounds the CIS were not both open within 8 s, with both drivers. I
+  don't know why.
+- An earlier run of 40 rounds with the original 7.3.9 driver had no coredump. One event came
+  after 2.7 s there, and everything worked normally after that. I don't know why the event
+  was missing so much more often later.
+- The headset briefly connected to a phone early in the 7.3.9 test. One of the 28 coredumps
+  falls into that time. The result is the same without it.
+- With emulated controllers, mgmt-tester and sco-tester gave the same results with and
+  without the patch. iso-tester sometimes aborts for me, equally often with both.
+
+Separate problem: kernel BUG after repeated controller failures
+
+This happened once, with the original 7.3.9 driver in the virtual machine, after the last
+coredump. The controller was reset twice and then did not answer during setup:
+
+  [  679.840517] Bluetooth: hci1: Opcode 0x2065 failed: -16
+  [  681.454004] Bluetooth: hci1: Mediatek coredump end
+  [  682.263142] Bluetooth: hci1: command 0x2062 tx timeout
+  [  687.732032] Bluetooth: hci1: last usb reset failed? Resetting again
+  [  688.132231] usb 1-1: reset high-speed USB device number 2 using xhci_hcd
+  [  700.951696] Bluetooth: hci2: Failed to apply iso setting (-110)
+  [  702.999238] Bluetooth: hci2: Opcode 0x0c03 failed: -110
+  [  707.096009] Bluetooth: hci2: AOSP get vendor capabilities (-110)
+  [  707.102269] list_del corruption, ffff8911c2daa000->next is LIST_POISON1 (dead000000000100)
+  [  707.102296] kernel BUG at lib/list_debug.c:56!
+  [  707.114704] Workqueue: events __usb_queue_reset_device
+  [  707.130662] Call Trace:
+  [  707.131436]  hci_unregister_dev+0x46/0x240 [bluetooth]
+  [  707.132286]  btusb_disconnect+0xad/0x230 [btusb]
+  [  707.133052]  usb_unbind_interface+0xa2/0x2f0
+  [  707.134560]  device_release_driver_internal+0x191/0x240
+  [  707.136186]  usb_forced_unbind_intf+0x91/0xe0
+  [  707.137705]  usb_reset_device+0x2d2/0x460
+  [  707.138355]  __usb_queue_reset_device+0x43/0x70
+
+The hdev was already removed from the list, so it may have been unregistered twice. The
+kernel was tainted by my rebuilt bluetooth.ko. The patch does not fix this.
+
+Possibly a separate host problem: at 14:46 the second Disconnect Complete was also missing.
+It arrived only after 2383 ms, together with the one for the ACL. There was no coredump, but
+afterwards the headset could not be connected for about 8 minutes. The btmon recording shows
+no LE connection command from the host in that time, although BlueZ reported connection
+timeouts and scanning still worked. Turning the adapter off and on fixed it.
+
+I can test patches or firmware, and I can send the btmon recording and the
+coredump privately (the recording may contain link keys). I have not tested
+other headsets, other MT7921 cards or a vanilla kernel.
+
+Disclosure: I did this testing with Claude, an AI assistant. It wrote the test scripts
+and the patch, read the logs and drafted this report. The patch has no Signed-off-by yet.
+I would like to know first if this is the right approach.
+
+Thanks

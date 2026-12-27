@@ -1,0 +1,57 @@
+Hi,
+
+Resending as plain text, because the lists rejected my first mail (HTML).
+Sorry for the duplicate if you already got it.
+
+I see two problems on an MT7921 combo card (PCIe 14c3:7961, Bluetooth
+USB 13d3:3563) when LE Audio unicast is used. The full report with
+measurements and logs is attached as a text file.
+
+Headset: JBL Tune 670NC, one LE ACL and two CIS (left and right).
+I have not tested other headsets.
+
+1. Wi-Fi: while CIS are established, 2.4 GHz Wi-Fi on the same card
+almost stops (0 to 2 Mbit/s, ping 230 to 540 ms). With A2DP AAC on the
+same band I get 29 Mbit/s down and 53 to 61 up. 5 GHz works well with
+CIS, about 140 Mbit/s down. This looks like a coexistence problem.
+
+2. Bluetooth: when the CIS are closed, the controller sometimes accepts
+HCI Disconnect but sends Disconnect Complete very late or not at all.
+The host gives up after 2 s, LE Remove CIG is refused with Command
+Disallowed, and after that the controller crashes with a coredump.
+I recorded this with firmware 20261207091133. With 20260224111243 I saw
+the same refused command and coredump, but have no btmon recording.
+
+The attached RFC patch for hci_sync.c waits up to 5 s for a CIS. If the
+event is still missing, it disconnects the ACL. It avoids the crash in
+my tests, but the late or missing event itself needs a firmware fix.
+
+Results with the real controller passed through to a virtual machine
+("missing" means that the host gave up waiting):
+
+7.3.9 original: 75 rounds, 28 missing, 28 coredumps
+7.3.9 patched: 80 rounds, 30 missing, 0 coredumps
+7.4 original: 16 rounds, 6 missing, 6 coredumps
+7.4 patched: 20 rounds, 5 missing, 0 coredumps
+
+An earlier run of 40 rounds with the original driver had no coredump.
+I don't know why the event was missing more often later. With the patch
+the headset still disconnects when the event is missing, and closing
+can take longer. The kernels were from Bazzite (7.3.9) and Fedora
+(7.4), not vanilla.
+
+The report also has a kernel BUG in hci_unregister_dev() that I saw
+once after repeated controller failures, without the patch.
+
+Questions:
+- MediaTek: can the firmware be fixed for both problems?
+- Is the approach in the patch right for the host side?
+
+I can test patches or firmware, and I can send the btmon recording and
+the coredump privately.
+
+Disclosure: I did this testing with Claude, an AI assistant. It wrote
+the test scripts and the patch, read the logs and drafted this report.
+The patch has no Signed-off-by yet.
+
+Thanks

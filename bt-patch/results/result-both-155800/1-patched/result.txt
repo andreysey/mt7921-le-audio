@@ -1,0 +1,73 @@
+driver: patched DD8988F80E22C9488D0686F, BlueZ bluetoothctl: 5.88, sound server: PulseAudio (on PipeWire 1.6.12)
+firmware: Build Time: 20261207091133
+  connected over LE Audio after 11 s (try 1)
+round 1: opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 11 s (try 1)
+round 2: NOT opened, closed, ok
+round 3: opened, NOT closed, ok
+round 4: opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 5: NOT opened, closed, ok
+round 6: NOT opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 11 s (try 1)
+round 7: NOT opened, closed, ok
+round 8: NOT opened, closed, ok
+round 9: NOT opened, closed, ok
+round 10: NOT opened, closed, ok
+round 11: NOT opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 11 s (try 1)
+round 12: NOT opened, closed, ok
+round 13: NOT opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 14: NOT opened, closed, ok
+round 15: NOT opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 16: NOT opened, closed, ok
+round 17: NOT opened, closed, ok
+round 18: NOT opened, closed, ok
+round 19: NOT opened, closed, ok
+round 20: opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 21: NOT opened, closed, ok
+round 22: opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 23: NOT opened, closed, ok
+round 24: opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 25: NOT opened, closed, ok
+round 26: NOT opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 27: NOT opened, closed, ok
+round 28: opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 29: NOT opened, closed, ok
+round 30: opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 31: NOT opened, closed, ok
+round 32: NOT opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 11 s (try 1)
+round 33: NOT opened, closed, ok
+round 34: opened, closed, ok
+round 35: opened, closed, ok
+round 36: NOT opened, closed, EVENT: missing confirmation caught by patch 1, chip reset by patch 0, Remove CIG refused 0, CRASH 0
+  crashes 8 s later: 0
+  connected over LE Audio after 12 s (try 1)
+round 37: NOT opened, closed, ok
+round 38: opened, closed, ok
+round 39: NOT opened, closed, ok
+round 40: NOT opened, closed, ok
+Summary (patched): 10 good rounds, 14 events, 14 caught by the patch, 0 resets, 0 crashes
+kernel problems: 0
