@@ -11,6 +11,14 @@ curl -fLO https://gitlab.com/kernel-firmware/linux-firmware/-/raw/5935e54fe098/m
 sha256sum BT_RAM_CODE_MT7961_1_2_hdr.bin   # 9005c275a688648a0f25f31a0922b0e90caeeb920b7647a1dfc89877273a1e9e
 ```
 
+**Wi-Fi firmware** (optional, needed by `firmware-wifi.sh`, which also checks the checksums)
+```
+mkdir -p ~/le-audio/firmware-wifi-new && cd ~/le-audio/firmware-wifi-new
+for f in WIFI_RAM_CODE_MT7961_1.bin WIFI_MT7961_patch_mcu_1_2_hdr.bin; do
+  curl -fLO https://gitlab.com/kernel-firmware/linux-firmware/-/raw/fa7d56fb81f7/mediatek/$f
+done
+```
+
 **Kernel 7.3.9** (the running kernel, with its `kernel-devel` package installed)
 ```
 cd ~/bt-patch
@@ -57,6 +65,7 @@ the original driver).
 - After a crash the adapter can be called `hci1` instead of `hci0`.
 - After a WirePlumber restart, run `headphones.sh le` again. Avoid several restarts in a row.
 - 2.4 GHz Wi-Fi stays slow with 2, 5 or 13 retransmissions. Signal strength does not explain it.
+- Wi-Fi firmware `20261207090846a` does not help on 2.4 GHz either (tested 2026-12-29).
 - 5 GHz Wi-Fi drops during background scans. A fixed BSSID in the Wi-Fi profile stops them.
 - On the laptop: 17 open/close rounds, 1 crash (`reports/laptop-crash-test.txt`).
 - `bluetoothd` crashes: same functions unchanged in BlueZ 5.88 and in master on 2026-12-27.

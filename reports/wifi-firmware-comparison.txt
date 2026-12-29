@@ -1,0 +1,80 @@
+Wi-Fi test with LE Audio, old and new Wi-Fi firmware, 2026-12-29. Unedited output of wifi-fw-test.sh.
+Run 1 was cut off by a shutdown during the AAC part: ignore its AAC line. Run 2 used a shorter script version
+(fewer repeats, same measurement). In run 2, the first AAC download (0.0) probably failed for another reason.
+
+##### Run 1: old Wi-Fi firmware
+START 2026-12-29 16:27:58
+Wi-Fi firmware: 20260224110909a, WM 20260224110949; Bluetooth firmware: 20261207091133; kernel 7.3.9-ogc1.1.fc45.x86_64
+== LE Audio, 5 GHz (control)
+RESULT: LE Audio is in use
+    freq: 5180.0
+    signal: -67 dBm
+    rx bitrate: 576.4 MBit/s 80MHz HE-MCS 5 HE-NSS 2 HE-GI 0 HE-DCM 0
+    tx bitrate: 360.3 MBit/s 80MHz HE-MCS 7 HE-NSS 1 HE-GI 0 HE-DCM 0
+LE 5 GHz                 down  151.3  up   67.2 Mbit/s  router 0.857 ms
+LE 5 GHz                 down  133.9  up   63.9 Mbit/s  router 1.759 ms
+    [5180.0 MHz, transports: active 7500/117/13/ active 7500/117/13/ ]
+== LE Audio, 2.4 GHz
+	freq: 2412.0
+RESULT: LE Audio is in use
+    freq: 2412.0
+    signal: -71 dBm
+    rx bitrate: 103.2 MBit/s 40MHz HE-MCS 2 HE-NSS 2 HE-GI 0 HE-DCM 0
+    tx bitrate: 206.4 MBit/s 40MHz HE-MCS 4 HE-NSS 2 HE-GI 0 HE-DCM 0
+LE 2.4 GHz #1            down    0.7  up    0.4 Mbit/s  router 93.125 ms
+LE 2.4 GHz #1            down    3.0  up    0.3 Mbit/s  router 56.960 ms
+    [2412.0 MHz, transports: active 7500/117/13/ active 7500/117/13/ ]
+LE 2.4 GHz #2            down    0.7  up    0.2 Mbit/s  router 65.376 ms
+LE 2.4 GHz #2            down    0.4  up    0.2 Mbit/s  router 49.807 ms
+    [2412.0 MHz, transports: active 7500/117/13/ active 7500/117/13/ ]
+LE 2.4 GHz #3            down    0.8  up    0.4 Mbit/s  router 73.711 ms
+LE 2.4 GHz #3            down    1.0  up    0.3 Mbit/s  router 59.647 ms
+    [2412.0 MHz, transports: active 7500/117/13/ active 7500/117/13/ ]
+== AAC, 2.4 GHz (control)
+	freq: 2412.0
+RESULT: LE Audio is NOT in use
+    freq: 2412.0
+    signal: -72 dBm
+    rx bitrate: 206.5 MBit/s 40MHz HE-MCS 8 HE-NSS 1 HE-GI 0 HE-DCM 0
+    tx bitrate: 206.4 MBit/s 40MHz HE-MCS 4 HE-NSS 2 HE-GI 0 HE-DCM 0
+AAC 2.4 GHz #1           down    4.4  up    0.3 Mbit/s  router 1059.278 ms
+
+##### Run 2: new Wi-Fi firmware
+START 2026-12-29 16:59:06
+Wi-Fi firmware: 20261207090846a, WM 20261207090913; Bluetooth firmware: 20261207091133; kernel 7.3.9-ogc1.1.fc45.x86_64
+== LE Audio, 5 GHz (control)
+RESULT: LE Audio is in use
+    freq: 5220.0
+    signal: -69 dBm
+    rx bitrate: 432.3 MBit/s 80MHz HE-MCS 4 HE-NSS 2 HE-GI 0 HE-DCM 0
+    tx bitrate: 360.3 MBit/s 80MHz HE-MCS 7 HE-NSS 1 HE-GI 0 HE-DCM 0
+LE 5 GHz                 down  139.2  up   75.9 Mbit/s  router 2.198 ms
+LE 5 GHz                 down  138.4  up   76.6 Mbit/s  router 2.910 ms
+    [5220.0 MHz, transports: active 7500/117/13/ active 7500/117/13/ ]
+== LE Audio, 2.4 GHz
+	freq: 2412.0
+RESULT: LE Audio is in use
+    freq: 2412.0
+    signal: -58 dBm
+    rx bitrate: 275.2 MBit/s 40MHz HE-MCS 5 HE-NSS 2 HE-GI 0 HE-DCM 0
+    tx bitrate: 344.1 MBit/s 40MHz HE-MCS 7 HE-NSS 2 HE-GI 0 HE-DCM 0
+LE 2.4 GHz #1            down    0.0  up    0.8 Mbit/s  router 72.475 ms
+LE 2.4 GHz #1            down    1.2  up    0.5 Mbit/s  router 52.860 ms
+    [2412.0 MHz, transports: active 7500/117/13/ active 7500/117/13/ ]
+LE 2.4 GHz #2            down    0.1  up    0.3 Mbit/s  router 126.786 ms
+LE 2.4 GHz #2            down    0.3  up    0.5 Mbit/s  router 48.355 ms
+    [2412.0 MHz, transports: active 7500/117/13/ active 7500/117/13/ ]
+== AAC, 2.4 GHz (control)
+	freq: 2412.0
+RESULT: LE Audio is NOT in use
+    freq: 2412.0
+    signal: -57 dBm
+    rx bitrate: 309.7 MBit/s 40MHz HE-MCS 6 HE-NSS 2 HE-GI 0 HE-DCM 0
+    tx bitrate: 229.4 MBit/s 40MHz HE-MCS 9 HE-NSS 1 HE-GI 0 HE-DCM 0
+AAC 2.4 GHz #1           down    0.0  up   64.1 Mbit/s  router 2.666 ms
+AAC 2.4 GHz #1           down  106.0  up   73.8 Mbit/s  router 2.240 ms
+    [2412.0 MHz, transports: active  ]
+Back to: 5220.0 MHz, RESULT: LE Audio is in use
+Chip errors during the test:
+Dez 29 17:00:38 bazzite kernel: Bluetooth: hci0: Opcode 0x2065 failed: -16
+END 2026-12-29 17:01:33
